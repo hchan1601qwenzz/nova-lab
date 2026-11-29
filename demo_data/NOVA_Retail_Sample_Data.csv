@@ -1,0 +1,801 @@
+﻿order_id,date,region,category,units,price,unit_cost,returned,branch,segment,channel,discount,logistics_cost
+NV-00000,2024-11-30,Miền Nam,Home,4,,123000.0,0,Cần Thơ,Cá nhân,Sàn TMĐT,0.0,25000
+NV-00001,2025-10-22,Miền Bắc,Tech,9,433000.0,,0,Hà Nội,Thành viên,Cửa hàng,0.0,5000
+NV-00002,02/04/2024,Miền Nam,Home,6,250000.0,140000.0,0,TP. HCM,Thành viên,Sàn TMĐT,0.2,13000
+NV-00003,31/02/2025,Miền Trung,Office,6,297000.0,153000.0,0,Huế,Doanh nghiệp,Website,0.1,12000
+NV-00004,2024-06-14,Miền Nam,Office,2,324.000 ₫,178000.0,0,TP. HCM,Doanh nghiệp,Cửa hàng,0.15,5000
+NV-00005,2025-07-22,Tây Nguyên,Tech,4,483000.0,202000.0,0,Đà Lạt,Cá nhân,Sàn TMĐT,0.0,"26,000 VND"
+NV-00006,2025-10-31,Tây Nguyên,Office,lỗi số,330000.0,180000.0,0,Buôn Ma Thuột,Doanh nghiệp,Website,0.15,16000
+NV-00007,2025-05-03,Tây Nguyên,Office,-3,331000.0,178000.0,0,Đà Lạt,Thành viên,Website,0.05,18000
+NV-00008,2025-07-19,Miền Nam,Home,4,240000.0,105000.0,0,Cần Thơ,Thành viên,Website,125%,17000
+NV-00009,2025-03-17,Miền Bắc,Personal,8,157000.0,65000.0,0,Hải Phòng,Cá nhân,Cửa hàng,20%,5000
+NV-00010,2025-11-14,Miền Nam,  HOME  ,6,231000.0,105000.0,0,TP. HCM,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-00011,2025-06-21,tây nguyên,Home,1,257000.0,128000.0,0,Buôn Ma Thuột,Cá nhân,Sàn TMĐT,0.0,20000
+NV-00012,2024-09-24,Miền Bắc,Home,5,255000.0,101000.0,5,  Hải Phòng ,Thành viên,Website,0.0,17000
+NV-00013,2024-10-13,Miền Bắc,Tech,3,25000000,231000.0,0,Hà Nội,Doanh nghiệp,Website,0.0,15000
+NV-00014,2024-02-15,Miền Bắc,Tech,1,456000.0,244000.0,999,Hải Phòng,Doanh nghiệp,Sàn TMĐT,0.0,20000
+NV-00015,2024-03-21,Miền Nam,Other,5,482000.0,290000.0,0,TP. HCM,Cá nhân,Cửa hàng,0.05,5000
+NV-00016,2025-07-25,Tây Nguyên,Tech,2,454000.0,189000.0,0,Đà Lạt,Doanh nghiệp,Sàn TMĐT,0.0,25000
+NV-00017,2024-04-09,Miền Nam,Home,4,232000.0,98000.0,0,TP. HCM,Doanh nghiệp,Website,0.0,22000
+NV-00018,2025-04-07,Miền Nam,Office,3,308000.0,182000.0,0,TP. HCM,Doanh nghiệp,Website,0.15,17000
+NV-00019,2024-08-11,Miền Bắc,Office,3,328000.0,175000.0,0,Hà Nội,Thành viên,Website,0.0,12000
+NV-00020,2025-06-09,Tây Nguyên,Tech,6,450000.0,198000.0,0,Buôn Ma Thuột,Thành viên,Website,0.15,20000
+NV-00021,2024-08-24,Miền Bắc,Office,6,290000.0,157000.0,0,Hải Phòng,Cá nhân,Cửa hàng,0.1,5000
+NV-00022,2025-06-18,Miền Bắc,Personal,6,172000.0,103000.0,0,Hà Nội,Doanh nghiệp,Cửa hàng,0.1,5000
+NV-00023,2024-07-06,Miền Nam,Personal,4,164000.0,94000.0,0,Cần Thơ,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-00024,2024-01-22,Miền Nam,Office,6,312000.0,136000.0,0,TP. HCM,Doanh nghiệp,Website,0.0,27000
+NV-00025,2025-03-08,Miền Nam,Tech,5,434000.0,250000.0,5,Cần Thơ,Thành viên,Sàn TMĐT,0.0,17000
+NV-00026,2025-02-02,Miền Trung,Tech,3,438000.0,227000.0,0,Huế,Doanh nghiệp,Website,0.0,16000
+NV-00027,2024-12-07,Miền Nam,Tech,5,473000.0,261000.0,0,Cần Thơ,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-00028,2024-07-24,Miền Trung,Tech,1,424000.0,265000.0,0,Huế,Doanh nghiệp,Sàn TMĐT,0.0,25000
+NV-00029,2025-10-09,Miền Bắc,Office,5,304000.0,159000.0,0,Hà Nội,Doanh nghiệp,Cửa hàng,0.1,5000
+NV-29432,2025-06-13,Miền Bắc,Home,3,241000.0,98000.0,0,Hà Nội,Cá nhân,Sàn TMĐT,0.0,16000
+NV-26926,2025-05-17,Miền Trung,Personal,3,163000.0,80000.0,0,Đà Nẵng,Doanh nghiệp,Sàn TMĐT,0.05,27000
+NV-00354,2024-06-17,Miền Bắc,Office,2,314000.0,137000.0,0,Hải Phòng,Doanh nghiệp,Sàn TMĐT,0.0,16000
+NV-15319,2025-10-03,Miền Bắc,Office,7,307000.0,178000.0,0,Hà Nội,Doanh nghiệp,Website,0.0,14000
+NV-02455,2024-09-27,Miền Bắc,Tech,2,477000.0,254000.0,0,Hải Phòng,Thành viên,Website,0.0,19000
+NV-34791,2025-10-24,Miền Nam,Office,9,320000.0,195000.0,0,TP. HCM,Thành viên,Cửa hàng,0.0,5000
+NV-12239,2024-11-10,Miền Nam,Home,6,244000.0,100000.0,0,TP. HCM,Cá nhân,Cửa hàng,0.1,5000
+NV-28576,2025-06-19,Tây Nguyên,Tech,4,485000.0,274000.0,0,Đà Lạt,Doanh nghiệp,Website,0.2,26000
+NV-19185,2025-02-15,Miền Bắc,Tech,1,472000.0,216000.0,0,Hà Nội,Cá nhân,Sàn TMĐT,0.05,14000
+NV-33648,2024-12-05,Tây Nguyên,Office,7,312000.0,198000.0,0,Buôn Ma Thuột,Thành viên,Sàn TMĐT,0.0,23000
+NV-09566,2025-02-03,Miền Bắc,Personal,5,155000.0,89000.0,0,Hà Nội,Doanh nghiệp,Website,0.05,24000
+NV-04175,2024-02-06,Miền Nam,Personal,2,169000.0,89000.0,0,TP. HCM,Doanh nghiệp,Website,0.05,20000
+NV-02100,2025-07-09,Miền Trung,Tech,5,458000.0,214000.0,0,Huế,Doanh nghiệp,Website,0.2,12000
+NV-40136,2025-03-23,Tây Nguyên,Home,4,245000.0,97000.0,0,Đà Lạt,Doanh nghiệp,Cửa hàng,0.15,5000
+NV-16895,2024-02-26,Miền Nam,Office,5,317000.0,173000.0,0,Cần Thơ,Doanh nghiệp,Sàn TMĐT,0.0,18000
+NV-16066,2024-11-07,Miền Nam,Personal,4,164000.0,84000.0,0,TP. HCM,Thành viên,Cửa hàng,0.15,5000
+NV-07178,2024-10-31,Miền Bắc,Office,5,312000.0,161000.0,0,Hà Nội,Cá nhân,Cửa hàng,0.0,5000
+NV-14532,2025-10-07,Miền Nam,Home,4,236000.0,145000.0,0,Cần Thơ,Thành viên,Cửa hàng,0.05,5000
+NV-13291,2024-09-16,Miền Trung,Personal,6,155000.0,63000.0,0,Huế,Thành viên,Website,0.1,28000
+NV-30614,2024-09-26,Miền Nam,Personal,5,157000.0,96000.0,0,Cần Thơ,Thành viên,Sàn TMĐT,0.0,13000
+NV-20989,2024-03-31,Miền Nam,Personal,3,166000.0,99000.0,0,Cần Thơ,Doanh nghiệp,Sàn TMĐT,0.0,27000
+NV-24167,2024-06-10,Miền Nam,Home,3,230000.0,145000.0,0,Cần Thơ,Cá nhân,Cửa hàng,0.0,5000
+NV-44711,2025-04-21,Miền Trung,Office,5,316000.0,125000.0,0,Đà Nẵng,Cá nhân,Sàn TMĐT,0.2,28000
+NV-44685,2025-09-28,Miền Bắc,Personal,4,174000.0,88000.0,0,Hải Phòng,Cá nhân,Sàn TMĐT,0.1,13000
+NV-36942,2024-12-27,Miền Bắc,Home,1,228000.0,117000.0,0,Hà Nội,Thành viên,Website,0.0,19000
+NV-30733,2024-09-16,Miền Nam,Home,2,247000.0,146000.0,0,Cần Thơ,Cá nhân,Cửa hàng,0.1,5000
+NV-46406,2025-12-17,Tây Nguyên,Personal,10,158000.0,94000.0,0,Đà Lạt,Cá nhân,Sàn TMĐT,0.0,23000
+NV-39565,2024-11-06,Miền Nam,Tech,3,463000.0,273000.0,3,TP. HCM,Thành viên,Cửa hàng,0.0,5000
+NV-22093,2024-03-05,Miền Bắc,Tech,2,436000.0,198000.0,0,Hà Nội,Doanh nghiệp,Website,0.2,27000
+NV-09435,2025-12-06,Miền Trung,Office,4,306000.0,185000.0,0,Đà Nẵng,Cá nhân,Website,0.0,24000
+NV-06445,2024-09-28,Miền Nam,Personal,3,158000.0,82000.0,0,Cần Thơ,Doanh nghiệp,Cửa hàng,0.05,5000
+NV-39278,2025-03-28,Miền Bắc,Personal,5,170000.0,82000.0,0,Hải Phòng,Doanh nghiệp,Cửa hàng,0.05,5000
+NV-02845,2024-05-15,Miền Bắc,Home,5,259000.0,101000.0,0,Hà Nội,Cá nhân,Sàn TMĐT,0.15,13000
+NV-05597,2024-05-02,Miền Bắc,Personal,3,174000.0,98000.0,0,Hải Phòng,Thành viên,Cửa hàng,0.1,5000
+NV-21865,2025-06-19,Miền Bắc,Office,2,318000.0,151000.0,2,Hải Phòng,Thành viên,Website,0.05,28000
+NV-24798,2025-04-19,Miền Trung,Personal,2,160000.0,96000.0,0,Huế,Doanh nghiệp,Sàn TMĐT,0.05,20000
+NV-45227,2025-02-28,Miền Nam,Home,3,234000.0,128000.0,0,TP. HCM,Thành viên,Website,0.1,15000
+NV-10360,2024-01-07,Miền Nam,Personal,4,160000.0,87000.0,0,Cần Thơ,Thành viên,Website,0.1,21000
+NV-19773,2025-08-29,Miền Bắc,Personal,3,171000.0,78000.0,0,Hà Nội,Cá nhân,Sàn TMĐT,0.05,15000
+NV-44829,2024-03-01,Miền Nam,Personal,1,157000.0,90000.0,0,Cần Thơ,Thành viên,Website,0.05,19000
+NV-13805,2024-06-09,Miền Nam,Tech,2,479000.0,239000.0,0,Cần Thơ,Thành viên,Cửa hàng,0.0,5000
+NV-23427,2024-07-26,Miền Nam,Office,4,296000.0,169000.0,0,TP. HCM,Doanh nghiệp,Sàn TMĐT,0.05,27000
+NV-06801,2024-09-03,Miền Nam,Home,2,257000.0,134000.0,0,Cần Thơ,Doanh nghiệp,Cửa hàng,0.1,5000
+NV-01458,2024-07-02,Miền Nam,Home,3,232000.0,126000.0,0,TP. HCM,Cá nhân,Cửa hàng,0.15,5000
+NV-20921,2024-04-26,Miền Nam,Personal,5,155000.0,85000.0,0,TP. HCM,Thành viên,Sàn TMĐT,0.0,27000
+NV-27805,2024-02-03,Miền Nam,Home,1,261000.0,138000.0,0,Cần Thơ,Cá nhân,Cửa hàng,0.05,5000
+NV-17446,2025-12-23,Miền Nam,Home,6,229000.0,128000.0,0,Cần Thơ,Thành viên,Website,0.15,23000
+NV-37523,2025-01-24,Miền Nam,Personal,5,175000.0,81000.0,0,TP. HCM,Thành viên,Cửa hàng,0.2,5000
+NV-29143,2025-03-03,Miền Bắc,Office,7,293000.0,181000.0,0,Hà Nội,Cá nhân,Cửa hàng,0.1,5000
+NV-46681,2024-03-07,Miền Bắc,Office,5,295000.0,164000.0,0,Hải Phòng,Cá nhân,Website,0.05,19000
+NV-02451,2025-09-27,Miền Bắc,Personal,2,172000.0,82000.0,0,Hà Nội,Thành viên,Website,0.0,20000
+NV-37512,2025-03-28,Miền Nam,Office,4,305000.0,138000.0,0,TP. HCM,Thành viên,Sàn TMĐT,0.0,17000
+NV-02816,2025-04-27,Miền Nam,Office,1,291000.0,184000.0,0,TP. HCM,Cá nhân,Sàn TMĐT,0.1,15000
+NV-47344,2024-09-27,Miền Bắc,Home,4,252000.0,124000.0,0,Hà Nội,Doanh nghiệp,Sàn TMĐT,0.0,15000
+NV-32193,2024-08-05,Miền Trung,Tech,3,447000.0,211000.0,0,Đà Nẵng,Thành viên,Cửa hàng,0.1,5000
+NV-07575,2025-03-30,Miền Trung,Tech,7,448000.0,215000.0,0,Đà Nẵng,Cá nhân,Cửa hàng,0.1,5000
+NV-44099,2024-08-02,Miền Bắc,Tech,3,482000.0,203000.0,0,Hải Phòng,Cá nhân,Cửa hàng,0.0,5000
+NV-21481,2024-08-17,Miền Trung,Office,4,323000.0,200000.0,0,Huế,Doanh nghiệp,Sàn TMĐT,0.0,13000
+NV-42940,2024-07-03,Tây Nguyên,Home,3,242000.0,100000.0,0,Đà Lạt,Thành viên,Website,0.05,22000
+NV-05736,2025-08-17,Miền Bắc,Home,4,229000.0,118000.0,0,Hải Phòng,Thành viên,Cửa hàng,0.15,5000
+NV-18861,2024-10-20,Miền Nam,Office,5,328000.0,153000.0,5,TP. HCM,Thành viên,Website,0.1,23000
+NV-23193,2024-07-10,Tây Nguyên,Office,2,297000.0,126000.0,0,Đà Lạt,Cá nhân,Website,0.1,27000
+NV-22305,2025-10-14,Tây Nguyên,Office,4,314000.0,147000.0,0,Đà Lạt,Doanh nghiệp,Cửa hàng,0.15,5000
+NV-32369,2024-01-23,Miền Nam,Home,4,230000.0,95000.0,0,Cần Thơ,Cá nhân,Sàn TMĐT,0.1,28000
+NV-26942,2024-12-10,Miền Bắc,Home,6,242000.0,148000.0,0,Hải Phòng,Thành viên,Cửa hàng,0.0,5000
+NV-36748,2024-09-24,Miền Nam,Tech,3,475000.0,247000.0,0,TP. HCM,Thành viên,Sàn TMĐT,0.1,18000
+NV-32336,2025-11-04,Miền Nam,Tech,5,457000.0,221000.0,0,TP. HCM,Thành viên,Cửa hàng,0.0,5000
+NV-47917,2024-06-20,Miền Trung,Home,3,261000.0,110000.0,0,Đà Nẵng,Thành viên,Cửa hàng,0.0,5000
+NV-06702,2025-04-06,Miền Nam,Personal,1,166000.0,76000.0,0,Cần Thơ,Doanh nghiệp,Website,0.0,22000
+NV-32897,2025-02-06,Miền Nam,Tech,5,451000.0,267000.0,0,Cần Thơ,Thành viên,Sàn TMĐT,0.0,28000
+NV-12243,2024-08-22,Miền Nam,Office,4,311000.0,124000.0,0,TP. HCM,Thành viên,Sàn TMĐT,0.05,18000
+NV-42604,2024-05-26,Miền Bắc,Home,4,233000.0,131000.0,0,Hải Phòng,Cá nhân,Website,0.0,22000
+NV-07026,2024-06-26,Miền Nam,Home,1,250000.0,138000.0,0,Cần Thơ,Doanh nghiệp,Website,0.0,24000
+NV-16285,2024-07-09,Tây Nguyên,Personal,2,168000.0,82000.0,0,Đà Lạt,Doanh nghiệp,Cửa hàng,0.1,5000
+NV-28570,2025-11-22,Miền Trung,Tech,2,429000.0,195000.0,0,Đà Nẵng,Doanh nghiệp,Sàn TMĐT,0.1,15000
+NV-36080,2024-01-04,Miền Nam,Personal,4,162000.0,101000.0,0,TP. HCM,Cá nhân,Cửa hàng,0.05,5000
+NV-18324,2024-02-27,Miền Nam,Tech,1,452000.0,257000.0,0,Cần Thơ,Thành viên,Cửa hàng,0.0,5000
+NV-30794,2024-07-01,Miền Nam,Personal,5,156000.0,90000.0,0,Cần Thơ,Cá nhân,Cửa hàng,0.0,5000
+NV-24593,2024-04-19,Tây Nguyên,Office,6,328000.0,189000.0,0,Buôn Ma Thuột,Thành viên,Website,0.0,26000
+NV-41887,2025-01-31,Miền Nam,Office,3,328000.0,182000.0,0,TP. HCM,Thành viên,Website,0.1,24000
+NV-39297,2024-02-09,Miền Nam,Office,2,296000.0,148000.0,0,TP. HCM,Doanh nghiệp,Website,0.0,21000
+NV-26555,2024-10-30,Miền Bắc,Personal,4,170000.0,75000.0,0,Hà Nội,Thành viên,Sàn TMĐT,0.0,24000
+NV-25083,2025-10-25,Miền Bắc,Home,2,246000.0,123000.0,2,Hải Phòng,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-14633,2025-12-22,Miền Nam,Personal,3,170000.0,86000.0,0,TP. HCM,Thành viên,Cửa hàng,0.0,5000
+NV-25828,2024-01-05,Miền Nam,Personal,3,156000.0,79000.0,0,Cần Thơ,Thành viên,Website,0.1,14000
+NV-48930,2025-01-09,Miền Nam,Personal,4,156000.0,90000.0,0,Cần Thơ,Thành viên,Sàn TMĐT,0.1,28000
+NV-40674,2024-01-25,Tây Nguyên,Office,2,292000.0,127000.0,0,Buôn Ma Thuột,Cá nhân,Sàn TMĐT,0.1,17000
+NV-06432,2025-04-01,Miền Nam,Personal,3,169000.0,106000.0,0,TP. HCM,Cá nhân,Website,0.0,22000
+NV-47132,2024-09-25,Miền Trung,Office,5,323000.0,134000.0,0,Đà Nẵng,Cá nhân,Website,0.0,22000
+NV-17631,2024-05-24,Miền Trung,Home,2,246000.0,108000.0,2,Huế,Doanh nghiệp,Website,0.05,20000
+NV-31459,2024-05-22,Miền Trung,Home,3,246000.0,100000.0,0,Huế,Thành viên,Sàn TMĐT,0.0,16000
+NV-01807,2025-04-03,Miền Nam,Tech,1,451000.0,274000.0,0,TP. HCM,Thành viên,Sàn TMĐT,0.0,14000
+NV-19564,2025-08-01,Miền Nam,Tech,1,456000.0,256000.0,1,Cần Thơ,Doanh nghiệp,Website,0.1,14000
+NV-33716,2024-09-25,Miền Nam,Office,4,321000.0,199000.0,0,TP. HCM,Thành viên,Website,0.0,28000
+NV-08116,2024-05-11,Miền Nam,Tech,5,428000.0,212000.0,0,Cần Thơ,Doanh nghiệp,Cửa hàng,0.15,5000
+NV-26108,2025-04-14,Miền Nam,Personal,3,159000.0,88000.0,0,TP. HCM,Doanh nghiệp,Website,0.15,26000
+NV-22685,2024-05-02,Miền Nam,Home,1,243000.0,149000.0,0,Cần Thơ,Thành viên,Cửa hàng,0.0,5000
+NV-33386,2025-06-19,Miền Nam,Personal,7,161000.0,66000.0,0,Cần Thơ,Doanh nghiệp,Website,0.2,27000
+NV-00138,2025-05-10,Miền Bắc,Office,3,293000.0,137000.0,0,Hải Phòng,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-46015,2024-06-11,Miền Nam,Home,5,247000.0,127000.0,0,TP. HCM,Cá nhân,Cửa hàng,0.1,5000
+NV-32093,2025-12-25,Miền Nam,Office,4,326000.0,139000.0,0,TP. HCM,Cá nhân,Website,0.1,15000
+NV-26395,2025-02-03,Miền Trung,Home,3,261000.0,152000.0,0,Huế,Cá nhân,Cửa hàng,0.15,5000
+NV-07196,2024-08-06,Tây Nguyên,Home,4,245000.0,118000.0,0,Buôn Ma Thuột,Cá nhân,Cửa hàng,0.0,5000
+NV-27022,2024-03-05,Miền Trung,Office,2,298000.0,133000.0,0,Đà Nẵng,Cá nhân,Sàn TMĐT,0.0,13000
+NV-40803,2025-02-15,Miền Bắc,Tech,2,448000.0,232000.0,0,Hải Phòng,Cá nhân,Cửa hàng,0.1,5000
+NV-48169,2025-05-15,Miền Trung,Personal,3,162000.0,80000.0,0,Huế,Thành viên,Sàn TMĐT,0.0,20000
+NV-07755,2024-03-19,Miền Bắc,Home,3,249000.0,117000.0,0,Hà Nội,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-13095,2024-03-21,Miền Bắc,Personal,4,164000.0,70000.0,0,Hải Phòng,Cá nhân,Website,0.0,15000
+NV-34468,2025-05-27,Miền Trung,Personal,3,167000.0,83000.0,0,Đà Nẵng,Doanh nghiệp,Cửa hàng,0.1,5000
+NV-25508,2025-06-19,Miền Nam,Home,6,240000.0,102000.0,0,Cần Thơ,Doanh nghiệp,Sàn TMĐT,0.0,20000
+NV-21573,2024-10-06,Miền Trung,Tech,4,451000.0,245000.0,0,Huế,Doanh nghiệp,Cửa hàng,0.1,5000
+NV-36443,2024-09-20,Miền Bắc,Personal,4,165000.0,66000.0,0,Hà Nội,Cá nhân,Website,0.15,19000
+NV-22046,2025-06-06,Miền Nam,Tech,6,431000.0,255000.0,0,Cần Thơ,Thành viên,Sàn TMĐT,0.0,19000
+NV-48921,2024-08-25,Miền Nam,Tech,1,438000.0,212000.0,0,TP. HCM,Doanh nghiệp,Sàn TMĐT,0.0,12000
+NV-21561,2024-07-06,Miền Bắc,Home,6,253000.0,110000.0,0,Hải Phòng,Thành viên,Website,0.0,18000
+NV-40386,2025-02-15,Miền Nam,Office,3,320000.0,181000.0,0,TP. HCM,Cá nhân,Website,0.1,20000
+NV-24074,2024-04-04,Tây Nguyên,Personal,2,163000.0,82000.0,0,Đà Lạt,Thành viên,Website,0.2,28000
+NV-10018,2024-04-23,Miền Bắc,Office,2,331000.0,137000.0,0,Hải Phòng,Thành viên,Cửa hàng,0.0,5000
+NV-37865,2024-01-31,Miền Nam,Home,5,251000.0,113000.0,0,Cần Thơ,Thành viên,Website,0.0,17000
+NV-20835,2024-05-21,Miền Nam,Home,6,237000.0,136000.0,0,TP. HCM,Cá nhân,Sàn TMĐT,0.1,23000
+NV-17100,2024-09-15,Miền Bắc,Tech,2,446000.0,268000.0,0,Hải Phòng,Thành viên,Cửa hàng,0.05,5000
+NV-35947,2025-10-26,Miền Nam,Office,3,297000.0,127000.0,0,TP. HCM,Cá nhân,Sàn TMĐT,0.0,24000
+NV-03410,2024-04-26,Miền Nam,Personal,6,158000.0,64000.0,0,Cần Thơ,Cá nhân,Website,0.1,18000
+NV-46550,2024-08-21,Miền Nam,Personal,5,158000.0,101000.0,0,Cần Thơ,Cá nhân,Cửa hàng,0.1,5000
+NV-13709,2025-03-12,Miền Nam,Office,4,290000.0,173000.0,0,Cần Thơ,Doanh nghiệp,Sàn TMĐT,0.15,16000
+NV-15362,2025-08-25,Miền Bắc,Home,5,251000.0,145000.0,0,Hà Nội,Cá nhân,Website,0.0,18000
+NV-19205,2025-07-27,Miền Bắc,Home,3,257000.0,124000.0,0,Hải Phòng,Doanh nghiệp,Sàn TMĐT,0.05,19000
+NV-06515,2024-06-05,Miền Trung,Tech,3,480000.0,275000.0,0,Đà Nẵng,Thành viên,Sàn TMĐT,0.15,16000
+NV-12113,2025-05-26,Tây Nguyên,Home,3,236000.0,121000.0,0,Buôn Ma Thuột,Thành viên,Website,0.05,20000
+NV-03538,2025-06-10,Miền Bắc,Personal,5,157000.0,98000.0,0,Hà Nội,Cá nhân,Sàn TMĐT,0.0,23000
+NV-46773,2024-01-20,Miền Bắc,Home,3,242000.0,117000.0,0,Hà Nội,Cá nhân,Sàn TMĐT,0.1,12000
+NV-26742,2024-04-25,Miền Nam,Home,1,233000.0,118000.0,0,Cần Thơ,Thành viên,Sàn TMĐT,0.0,20000
+NV-00698,2024-03-19,Miền Trung,Home,4,232000.0,135000.0,0,Đà Nẵng,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-40450,2025-03-15,Miền Nam,Home,4,238000.0,112000.0,0,TP. HCM,Doanh nghiệp,Website,0.15,17000
+NV-40035,2025-03-21,Miền Bắc,Office,3,304000.0,178000.0,0,Hải Phòng,Cá nhân,Cửa hàng,0.0,5000
+NV-39491,2024-08-10,Miền Trung,Personal,3,170000.0,109000.0,0,Đà Nẵng,Doanh nghiệp,Website,0.0,22000
+NV-25714,2025-05-07,Miền Nam,Tech,2,440000.0,251000.0,0,TP. HCM,Thành viên,Sàn TMĐT,0.0,25000
+NV-38222,2025-04-12,Miền Trung,Home,3,242000.0,137000.0,0,Đà Nẵng,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-32741,2025-12-18,Miền Bắc,Home,3,246000.0,147000.0,0,Hà Nội,Cá nhân,Cửa hàng,0.0,5000
+NV-37398,2025-06-12,Miền Bắc,Home,3,232000.0,124000.0,0,Hà Nội,Cá nhân,Cửa hàng,0.0,5000
+NV-47532,2025-01-17,Miền Trung,Home,6,241000.0,118000.0,0,Huế,Doanh nghiệp,Sàn TMĐT,0.15,18000
+NV-02591,2025-10-20,Miền Trung,Tech,6,444000.0,214000.0,0,Đà Nẵng,Cá nhân,Cửa hàng,0.15,5000
+NV-30036,2024-03-21,Miền Nam,Office,1,329000.0,148000.0,0,Cần Thơ,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-45981,2025-04-27,Miền Nam,Tech,2,451000.0,243000.0,0,Cần Thơ,Thành viên,Sàn TMĐT,0.0,20000
+NV-00753,2024-02-03,Miền Trung,Office,2,292000.0,128000.0,0,Đà Nẵng,Doanh nghiệp,Website,0.05,12000
+NV-23011,2024-12-07,Miền Bắc,Office,3,325000.0,192000.0,0,Hải Phòng,Thành viên,Cửa hàng,0.0,5000
+NV-40830,2025-12-25,Miền Bắc,Personal,5,173000.0,96000.0,0,Hà Nội,Cá nhân,Website,0.0,19000
+NV-36827,2025-11-08,Miền Nam,Home,5,238000.0,99000.0,0,TP. HCM,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-33422,2024-07-16,Miền Nam,Home,6,236000.0,110000.0,6,Cần Thơ,Thành viên,Website,0.15,27000
+NV-12152,2025-08-18,Miền Bắc,Home,4,261000.0,145000.0,0,Hà Nội,Doanh nghiệp,Sàn TMĐT,0.0,18000
+NV-29566,2024-03-25,Miền Nam,Tech,7,456000.0,278000.0,0,Cần Thơ,Cá nhân,Sàn TMĐT,0.0,26000
+NV-27020,2025-11-09,Miền Nam,Personal,2,154000.0,61000.0,0,Cần Thơ,Cá nhân,Cửa hàng,0.1,5000
+NV-28354,2025-06-22,Miền Nam,Office,2,322000.0,165000.0,0,TP. HCM,Thành viên,Cửa hàng,0.0,5000
+NV-06890,2025-01-13,Miền Nam,Office,5,317000.0,188000.0,0,TP. HCM,Thành viên,Website,0.1,14000
+NV-40325,2025-08-19,Miền Nam,Home,1,250000.0,113000.0,0,Cần Thơ,Thành viên,Cửa hàng,0.0,5000
+NV-46031,2024-09-14,Tây Nguyên,Home,4,232000.0,122000.0,0,Đà Lạt,Doanh nghiệp,Sàn TMĐT,0.0,21000
+NV-07805,2024-01-03,Miền Bắc,Tech,7,450000.0,280000.0,0,Hải Phòng,Cá nhân,Sàn TMĐT,0.05,25000
+NV-25660,2024-08-13,Miền Bắc,Personal,4,168000.0,107000.0,0,Hải Phòng,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-11302,2024-05-14,Miền Nam,Home,3,251000.0,148000.0,0,Cần Thơ,Cá nhân,Website,0.05,25000
+NV-30932,2024-09-19,Miền Nam,Tech,4,423000.0,211000.0,0,Cần Thơ,Thành viên,Cửa hàng,0.0,5000
+NV-27387,2025-10-18,Miền Nam,Office,3,300000.0,161000.0,0,TP. HCM,Thành viên,Cửa hàng,0.0,5000
+NV-29127,2025-05-05,Miền Nam,Tech,3,443000.0,196000.0,0,TP. HCM,Doanh nghiệp,Cửa hàng,0.1,5000
+NV-12091,2024-12-30,Miền Bắc,Office,4,291000.0,124000.0,0,Hải Phòng,Cá nhân,Cửa hàng,0.05,5000
+NV-19550,2024-09-06,Miền Nam,Home,5,250000.0,99000.0,0,Cần Thơ,Thành viên,Website,0.1,23000
+NV-16390,2024-11-08,Miền Trung,Office,5,293000.0,187000.0,0,Huế,Cá nhân,Cửa hàng,0.1,5000
+NV-42639,2024-01-07,Miền Bắc,Office,4,291000.0,142000.0,4,Hải Phòng,Cá nhân,Cửa hàng,0.05,5000
+NV-14354,2025-09-16,Miền Bắc,Personal,3,155000.0,68000.0,0,Hải Phòng,Thành viên,Website,0.0,22000
+NV-30424,2024-07-15,Miền Nam,Home,5,258000.0,103000.0,0,TP. HCM,Thành viên,Cửa hàng,0.0,5000
+NV-25474,2024-06-05,Miền Nam,Home,3,233000.0,117000.0,0,Cần Thơ,Cá nhân,Cửa hàng,0.05,5000
+NV-14857,2025-12-10,Miền Bắc,Home,4,253000.0,156000.0,0,Hải Phòng,Cá nhân,Cửa hàng,0.05,5000
+NV-45164,2024-05-10,Tây Nguyên,Office,2,302000.0,162000.0,0,Đà Lạt,Thành viên,Cửa hàng,0.1,5000
+NV-19782,2024-11-28,Miền Nam,Office,3,310000.0,154000.0,3,TP. HCM,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-05177,2024-12-25,Miền Bắc,Personal,3,155000.0,82000.0,0,Hải Phòng,Cá nhân,Cửa hàng,0.15,5000
+NV-03586,2025-01-27,Miền Bắc,Home,6,246000.0,126000.0,0,Hà Nội,Cá nhân,Sàn TMĐT,0.0,18000
+NV-01634,2025-06-07,Miền Nam,Personal,3,171000.0,93000.0,3,TP. HCM,Cá nhân,Sàn TMĐT,0.05,17000
+NV-47410,2025-02-01,Miền Nam,Office,5,316000.0,151000.0,5,Cần Thơ,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-28839,2025-12-24,Miền Trung,Home,4,228000.0,145000.0,0,Đà Nẵng,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-33503,2025-03-10,Miền Nam,Home,1,237000.0,121000.0,0,Cần Thơ,Thành viên,Website,0.05,26000
+NV-07670,2025-07-15,Tây Nguyên,Tech,5,423000.0,231000.0,0,Đà Lạt,Cá nhân,Website,0.0,26000
+NV-20211,2025-01-17,Miền Trung,Home,2,262000.0,115000.0,0,Đà Nẵng,Cá nhân,Sàn TMĐT,0.15,18000
+NV-27237,2024-08-29,Miền Bắc,Personal,4,175000.0,81000.0,0,Hà Nội,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-30723,2025-04-12,Miền Nam,Home,2,236000.0,97000.0,0,Cần Thơ,Doanh nghiệp,Website,0.0,15000
+NV-02787,2024-08-06,Miền Nam,Tech,4,428000.0,189000.0,0,TP. HCM,Cá nhân,Website,0.0,14000
+NV-32013,2024-03-19,Miền Nam,Tech,3,482000.0,295000.0,3,Cần Thơ,Doanh nghiệp,Sàn TMĐT,0.05,25000
+NV-40848,2024-09-29,Miền Bắc,Personal,3,170000.0,103000.0,0,Hải Phòng,Doanh nghiệp,Sàn TMĐT,0.15,22000
+NV-09691,2024-08-15,Miền Bắc,Tech,3,464000.0,232000.0,0,Hải Phòng,Cá nhân,Cửa hàng,0.1,5000
+NV-22679,2025-08-13,Miền Bắc,Personal,4,157000.0,75000.0,0,Hải Phòng,Thành viên,Cửa hàng,0.15,5000
+NV-29385,2024-04-29,Miền Nam,Home,3,255000.0,145000.0,0,Cần Thơ,Thành viên,Sàn TMĐT,0.0,28000
+NV-00951,2024-08-09,Miền Trung,Tech,4,456000.0,234000.0,0,Đà Nẵng,Cá nhân,Cửa hàng,0.15,5000
+NV-24308,2025-02-13,Miền Bắc,Tech,2,425000.0,181000.0,0,Hà Nội,Cá nhân,Sàn TMĐT,0.1,14000
+NV-24422,2024-12-16,Miền Nam,Home,5,254000.0,140000.0,0,Cần Thơ,Thành viên,Website,0.1,22000
+NV-37250,2025-02-23,Miền Nam,Tech,4,471000.0,299000.0,0,TP. HCM,Thành viên,Cửa hàng,0.1,5000
+NV-43220,2025-12-17,Miền Nam,Personal,6,166000.0,81000.0,0,TP. HCM,Cá nhân,Sàn TMĐT,0.0,14000
+NV-18352,2024-06-10,Miền Nam,Tech,4,475000.0,266000.0,0,TP. HCM,Cá nhân,Cửa hàng,0.0,5000
+NV-36324,2024-05-16,Miền Trung,Tech,6,473000.0,285000.0,0,Đà Nẵng,Thành viên,Cửa hàng,0.0,5000
+NV-03805,2025-01-02,Miền Nam,Home,3,232000.0,95000.0,0,TP. HCM,Cá nhân,Sàn TMĐT,0.15,23000
+NV-49853,2025-10-11,Tây Nguyên,Office,1,331000.0,170000.0,0,Buôn Ma Thuột,Cá nhân,Cửa hàng,0.0,5000
+NV-09687,2024-01-18,Miền Trung,Tech,2,440000.0,253000.0,2,Huế,Thành viên,Website,0.0,24000
+NV-00356,2025-04-21,Miền Bắc,Home,2,237000.0,95000.0,0,Hải Phòng,Cá nhân,Website,0.1,18000
+NV-31795,2025-04-10,Miền Nam,Personal,4,170000.0,105000.0,0,Cần Thơ,Thành viên,Cửa hàng,0.1,5000
+NV-42386,2024-11-30,Miền Nam,Home,3,258000.0,121000.0,0,Cần Thơ,Cá nhân,Website,0.1,13000
+NV-42782,2025-01-30,Miền Bắc,Office,6,310000.0,170000.0,0,Hải Phòng,Cá nhân,Cửa hàng,0.05,5000
+NV-38837,2024-12-06,Miền Bắc,Home,4,252000.0,129000.0,0,Hà Nội,Doanh nghiệp,Website,0.15,18000
+NV-17619,2024-07-11,Miền Nam,Office,2,298000.0,150000.0,0,Cần Thơ,Cá nhân,Sàn TMĐT,0.05,22000
+NV-01036,2024-07-27,Miền Nam,Tech,2,432000.0,236000.0,0,TP. HCM,Cá nhân,Sàn TMĐT,0.0,19000
+NV-22150,2024-05-28,Miền Trung,Home,4,244000.0,144000.0,0,Đà Nẵng,Thành viên,Cửa hàng,0.0,5000
+NV-24586,2024-06-02,Miền Nam,Tech,3,459000.0,200000.0,0,Cần Thơ,Thành viên,Website,0.0,28000
+NV-03051,2024-06-17,Miền Nam,Home,6,256000.0,149000.0,0,Cần Thơ,Cá nhân,Cửa hàng,0.0,5000
+NV-22194,2025-11-03,Miền Bắc,Home,6,259000.0,144000.0,0,Hà Nội,Thành viên,Website,0.05,16000
+NV-33507,2024-05-01,Miền Nam,Home,4,247000.0,140000.0,0,Cần Thơ,Thành viên,Cửa hàng,0.0,5000
+NV-20978,2024-01-14,Miền Nam,Home,2,243000.0,100000.0,0,TP. HCM,Doanh nghiệp,Website,0.0,13000
+NV-40084,2025-05-08,Tây Nguyên,Tech,5,433000.0,198000.0,0,Đà Lạt,Thành viên,Website,0.05,15000
+NV-16656,2024-08-05,Miền Bắc,Home,4,230000.0,138000.0,0,Hải Phòng,Doanh nghiệp,Website,0.05,21000
+NV-38899,2024-10-12,Miền Bắc,Home,4,250000.0,134000.0,0,Hà Nội,Cá nhân,Website,0.15,13000
+NV-17476,2025-01-30,Miền Trung,Office,2,289000.0,131000.0,0,Huế,Doanh nghiệp,Cửa hàng,0.1,5000
+NV-06047,2025-08-13,Miền Bắc,Tech,4,487000.0,295000.0,0,Hà Nội,Cá nhân,Website,0.15,16000
+NV-37524,2025-07-03,Miền Bắc,Personal,4,175000.0,99000.0,0,Hà Nội,Cá nhân,Sàn TMĐT,0.0,21000
+NV-43645,2025-09-05,Miền Bắc,Home,2,247000.0,123000.0,0,Hải Phòng,Cá nhân,Website,0.1,22000
+NV-08791,2025-05-29,Miền Nam,Home,3,262000.0,142000.0,0,TP. HCM,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-01646,2025-08-24,Miền Nam,Personal,5,171000.0,107000.0,0,TP. HCM,Doanh nghiệp,Cửa hàng,0.1,5000
+NV-34505,2025-02-18,Miền Nam,Tech,5,442000.0,238000.0,0,Cần Thơ,Doanh nghiệp,Sàn TMĐT,0.05,22000
+NV-17260,2024-09-05,Miền Nam,Tech,7,471000.0,238000.0,0,Cần Thơ,Doanh nghiệp,Website,0.0,28000
+NV-10359,2025-11-01,Miền Nam,Office,6,304000.0,164000.0,0,TP. HCM,Doanh nghiệp,Website,0.1,12000
+NV-04476,2025-07-28,Miền Nam,Home,2,245000.0,156000.0,0,TP. HCM,Cá nhân,Sàn TMĐT,0.15,21000
+NV-04954,2025-12-20,Miền Trung,Home,7,242000.0,114000.0,0,Đà Nẵng,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-19545,2025-10-09,Miền Nam,Personal,6,161000.0,64000.0,0,TP. HCM,Doanh nghiệp,Cửa hàng,0.15,5000
+NV-30797,2024-10-15,Miền Nam,Personal,6,165000.0,89000.0,0,Cần Thơ,Cá nhân,Cửa hàng,0.0,5000
+NV-29870,2025-09-25,Miền Nam,Home,3,242000.0,102000.0,0,TP. HCM,Thành viên,Website,0.0,25000
+NV-21570,2024-06-19,Miền Bắc,Home,3,247000.0,124000.0,0,Hải Phòng,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-22461,2024-10-14,Miền Nam,Home,3,233000.0,136000.0,0,TP. HCM,Cá nhân,Website,0.0,28000
+NV-48780,2025-11-29,Miền Bắc,Tech,1,455000.0,212000.0,0,Hải Phòng,Thành viên,Website,0.2,28000
+NV-41182,2024-03-24,Miền Nam,Home,2,255000.0,151000.0,0,Cần Thơ,Doanh nghiệp,Website,0.1,27000
+NV-43734,2024-09-01,Tây Nguyên,Tech,3,468000.0,266000.0,0,Đà Lạt,Doanh nghiệp,Cửa hàng,0.05,5000
+NV-48196,2024-06-06,Miền Nam,Tech,5,431000.0,193000.0,0,Cần Thơ,Cá nhân,Cửa hàng,0.0,5000
+NV-19981,2025-06-19,Miền Trung,Office,1,292000.0,158000.0,0,Huế,Thành viên,Website,0.0,26000
+NV-47291,2025-10-26,Miền Bắc,Personal,3,168000.0,86000.0,0,Hải Phòng,Doanh nghiệp,Sàn TMĐT,0.1,23000
+NV-05335,2024-12-31,Miền Bắc,Office,6,298000.0,124000.0,0,Hải Phòng,Cá nhân,Website,0.15,12000
+NV-06626,2024-05-31,Miền Nam,Personal,3,156000.0,98000.0,0,Cần Thơ,Doanh nghiệp,Sàn TMĐT,0.0,14000
+NV-04949,2024-07-16,Miền Trung,Tech,2,472000.0,255000.0,0,Đà Nẵng,Thành viên,Cửa hàng,0.0,5000
+NV-46160,2025-10-28,Miền Bắc,Tech,4,473000.0,253000.0,0,Hải Phòng,Cá nhân,Website,0.1,27000
+NV-42159,2024-10-18,Miền Nam,Home,5,256000.0,151000.0,0,Cần Thơ,Doanh nghiệp,Website,0.0,23000
+NV-08720,2025-12-23,Miền Nam,Personal,3,166000.0,75000.0,0,TP. HCM,Doanh nghiệp,Cửa hàng,0.1,5000
+NV-34014,2024-10-20,Miền Nam,Home,5,243000.0,151000.0,0,TP. HCM,Thành viên,Cửa hàng,0.0,5000
+NV-34152,2024-09-09,Miền Nam,Tech,2,439000.0,177000.0,0,TP. HCM,Thành viên,Website,0.0,22000
+NV-06450,2025-01-11,Miền Nam,Personal,3,172000.0,100000.0,0,Cần Thơ,Thành viên,Website,0.0,23000
+NV-16898,2025-11-14,Miền Bắc,Tech,7,430000.0,183000.0,0,Hải Phòng,Cá nhân,Sàn TMĐT,0.1,17000
+NV-21307,2025-11-20,Miền Nam,Tech,6,430000.0,225000.0,0,TP. HCM,Thành viên,Sàn TMĐT,0.0,23000
+NV-13881,2024-05-07,Miền Bắc,Home,5,243000.0,98000.0,5,Hải Phòng,Thành viên,Cửa hàng,0.0,5000
+NV-30859,2024-04-02,Miền Bắc,Personal,2,159000.0,69000.0,0,Hải Phòng,Cá nhân,Cửa hàng,0.0,5000
+NV-12068,2024-01-13,Miền Nam,Home,4,259000.0,144000.0,0,Cần Thơ,Cá nhân,Cửa hàng,0.0,5000
+NV-29860,2025-05-26,Miền Nam,Tech,1,460000.0,192000.0,0,Cần Thơ,Cá nhân,Website,0.1,21000
+NV-01657,2024-07-20,Miền Nam,Personal,2,171000.0,69000.0,0,TP. HCM,Thành viên,Website,0.05,22000
+NV-12550,2024-12-26,Miền Nam,Tech,7,485000.0,225000.0,0,Cần Thơ,Doanh nghiệp,Website,0.0,13000
+NV-49085,2025-11-08,Miền Nam,Personal,7,166000.0,82000.0,0,Cần Thơ,Cá nhân,Cửa hàng,0.0,5000
+NV-20512,2025-04-02,Miền Nam,Personal,4,165000.0,105000.0,4,Cần Thơ,Doanh nghiệp,Sàn TMĐT,0.0,17000
+NV-26464,2025-01-07,Miền Nam,Office,4,328000.0,166000.0,0,TP. HCM,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-21103,2025-09-23,Miền Nam,Home,6,258000.0,120000.0,0,Cần Thơ,Thành viên,Sàn TMĐT,0.0,21000
+NV-11024,2025-05-06,Miền Nam,Home,3,229000.0,122000.0,0,Cần Thơ,Thành viên,Website,0.0,17000
+NV-38111,2025-05-10,Miền Nam,Tech,3,481000.0,205000.0,0,Cần Thơ,Cá nhân,Cửa hàng,0.15,5000
+NV-13457,2024-09-10,Tây Nguyên,Tech,3,433000.0,219000.0,0,Đà Lạt,Doanh nghiệp,Website,0.2,15000
+NV-04638,2024-06-05,Miền Nam,Office,3,315000.0,159000.0,0,TP. HCM,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-16092,2024-06-15,Tây Nguyên,Home,4,244000.0,105000.0,0,Buôn Ma Thuột,Thành viên,Cửa hàng,0.15,5000
+NV-47950,2025-02-16,Miền Trung,Tech,4,446000.0,259000.0,0,Huế,Cá nhân,Sàn TMĐT,0.0,22000
+NV-40213,2024-08-16,Miền Bắc,Home,2,250000.0,114000.0,0,Hải Phòng,Doanh nghiệp,Website,0.0,27000
+NV-44515,2025-02-16,Miền Bắc,Home,4,233000.0,110000.0,0,Hà Nội,Cá nhân,Website,0.15,17000
+NV-42772,2025-03-27,Miền Nam,Personal,3,162000.0,96000.0,0,Cần Thơ,Doanh nghiệp,Sàn TMĐT,0.0,18000
+NV-13088,2025-05-27,Miền Nam,Tech,3,472000.0,197000.0,0,Cần Thơ,Thành viên,Sàn TMĐT,0.0,12000
+NV-17740,2025-06-08,Miền Bắc,Tech,6,461000.0,191000.0,0,Hải Phòng,Thành viên,Sàn TMĐT,0.0,20000
+NV-43301,2025-07-30,Miền Bắc,Tech,5,435000.0,232000.0,0,Hà Nội,Thành viên,Website,0.05,18000
+NV-28138,2024-05-06,Tây Nguyên,Office,6,291000.0,163000.0,0,Đà Lạt,Cá nhân,Sàn TMĐT,0.1,24000
+NV-24888,2025-08-25,Miền Bắc,Tech,6,476000.0,262000.0,0,Hải Phòng,Cá nhân,Cửa hàng,0.05,5000
+NV-12435,2025-10-11,Miền Bắc,Personal,3,154000.0,81000.0,0,Hải Phòng,Doanh nghiệp,Sàn TMĐT,0.0,20000
+NV-12777,2024-07-18,Miền Nam,Tech,2,447000.0,179000.0,0,Cần Thơ,Doanh nghiệp,Website,0.0,25000
+NV-23594,2025-02-19,Miền Nam,Tech,4,454000.0,269000.0,0,TP. HCM,Cá nhân,Sàn TMĐT,0.0,20000
+NV-16878,2025-02-14,Miền Nam,Personal,3,165000.0,78000.0,0,Cần Thơ,Thành viên,Sàn TMĐT,0.15,27000
+NV-02629,2025-10-10,Miền Bắc,Tech,7,426000.0,202000.0,0,Hà Nội,Cá nhân,Website,0.0,26000
+NV-12181,2024-03-08,Miền Bắc,Tech,1,432000.0,214000.0,0,Hải Phòng,Cá nhân,Website,0.05,14000
+NV-40729,2025-07-12,Miền Bắc,Office,4,319000.0,194000.0,0,Hải Phòng,Doanh nghiệp,Sàn TMĐT,0.0,18000
+NV-36343,2025-11-26,Miền Nam,Personal,4,160000.0,73000.0,0,Cần Thơ,Cá nhân,Website,0.15,27000
+NV-17343,2024-06-22,Miền Nam,Personal,3,169000.0,90000.0,0,Cần Thơ,Thành viên,Website,0.1,19000
+NV-31433,2024-08-02,Miền Nam,Office,4,326000.0,193000.0,0,Cần Thơ,Cá nhân,Website,0.1,27000
+NV-10720,2025-11-03,Miền Bắc,Office,7,320000.0,140000.0,0,Hà Nội,Cá nhân,Website,0.0,17000
+NV-18884,2024-06-29,Miền Bắc,Home,6,261000.0,120000.0,0,Hải Phòng,Thành viên,Sàn TMĐT,0.0,17000
+NV-30099,2025-12-21,Tây Nguyên,Home,4,241000.0,136000.0,0,Buôn Ma Thuột,Cá nhân,Sàn TMĐT,0.05,20000
+NV-15832,2025-03-02,Tây Nguyên,Home,5,262000.0,115000.0,0,Buôn Ma Thuột,Thành viên,Website,0.0,16000
+NV-01782,2025-02-20,Tây Nguyên,Personal,2,166000.0,85000.0,0,Đà Lạt,Doanh nghiệp,Sàn TMĐT,0.15,26000
+NV-42689,2025-12-06,Miền Nam,Home,6,230000.0,101000.0,0,Cần Thơ,Thành viên,Sàn TMĐT,0.05,13000
+NV-41250,2025-02-26,Miền Nam,Personal,2,170000.0,91000.0,0,TP. HCM,Thành viên,Cửa hàng,0.0,5000
+NV-20469,2025-02-07,Miền Bắc,Tech,6,456000.0,239000.0,0,Hà Nội,Doanh nghiệp,Sàn TMĐT,0.0,16000
+NV-32887,2025-12-05,Miền Nam,Personal,6,164000.0,66000.0,0,Cần Thơ,Doanh nghiệp,Website,0.0,15000
+NV-08607,2024-02-29,Miền Nam,Home,2,235000.0,125000.0,0,Cần Thơ,Cá nhân,Sàn TMĐT,0.0,23000
+NV-29101,2024-12-31,Tây Nguyên,Tech,5,475000.0,191000.0,0,Đà Lạt,Doanh nghiệp,Sàn TMĐT,0.0,13000
+NV-37804,2024-04-16,Miền Nam,Tech,1,484000.0,235000.0,0,Cần Thơ,Cá nhân,Website,0.1,12000
+NV-21456,2024-10-19,Miền Bắc,Office,3,292000.0,144000.0,0,Hà Nội,Doanh nghiệp,Cửa hàng,0.1,5000
+NV-26419,2025-06-25,Miền Bắc,Office,4,326000.0,167000.0,0,Hải Phòng,Doanh nghiệp,Website,0.1,16000
+NV-42020,2024-04-19,Miền Trung,Home,4,235000.0,106000.0,0,Đà Nẵng,Thành viên,Cửa hàng,0.1,5000
+NV-31790,2025-02-23,Miền Nam,Office,3,325000.0,155000.0,0,TP. HCM,Doanh nghiệp,Sàn TMĐT,0.0,14000
+NV-22353,2024-12-12,Miền Nam,Office,7,324000.0,190000.0,0,TP. HCM,Thành viên,Sàn TMĐT,0.1,13000
+NV-49493,2025-08-30,Miền Bắc,Office,4,301000.0,169000.0,0,Hải Phòng,Cá nhân,Sàn TMĐT,0.05,18000
+NV-28247,2025-04-21,Miền Nam,Tech,5,478000.0,197000.0,0,TP. HCM,Thành viên,Sàn TMĐT,0.05,20000
+NV-43375,2025-03-15,Miền Bắc,Tech,8,441000.0,185000.0,0,Hà Nội,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-25569,2024-11-21,Miền Bắc,Personal,4,167000.0,95000.0,0,Hà Nội,Thành viên,Sàn TMĐT,0.0,18000
+NV-13655,2025-01-30,Miền Nam,Personal,3,162000.0,83000.0,0,Cần Thơ,Cá nhân,Sàn TMĐT,0.1,24000
+NV-06914,2024-11-04,Miền Trung,Home,3,258000.0,141000.0,0,Đà Nẵng,Cá nhân,Cửa hàng,0.05,5000
+NV-09594,2025-12-21,Miền Nam,Office,3,328000.0,151000.0,0,TP. HCM,Cá nhân,Cửa hàng,0.1,5000
+NV-15330,2024-12-18,Miền Bắc,Office,3,310000.0,177000.0,0,Hải Phòng,Doanh nghiệp,Website,0.0,14000
+NV-22639,2024-09-16,Miền Nam,Home,3,243000.0,98000.0,0,Cần Thơ,Doanh nghiệp,Website,0.0,20000
+NV-20515,2025-12-10,Miền Nam,Home,7,256000.0,161000.0,0,TP. HCM,Thành viên,Website,0.15,28000
+NV-39650,2024-11-17,Miền Bắc,Tech,4,457000.0,224000.0,0,Hà Nội,Cá nhân,Sàn TMĐT,0.1,25000
+NV-12563,2024-02-04,Miền Nam,Office,5,321000.0,160000.0,5,Cần Thơ,Cá nhân,Website,0.15,16000
+NV-34823,2025-05-20,Miền Nam,Office,4,298000.0,131000.0,0,Cần Thơ,Thành viên,Sàn TMĐT,0.0,18000
+NV-31686,2024-12-09,Miền Nam,Tech,2,462000.0,250000.0,0,Cần Thơ,Cá nhân,Cửa hàng,0.05,5000
+NV-02519,2025-05-12,Tây Nguyên,Tech,6,487000.0,264000.0,0,Buôn Ma Thuột,Thành viên,Sàn TMĐT,0.05,22000
+NV-23236,2025-12-27,Miền Bắc,Home,7,237000.0,139000.0,0,Hải Phòng,Cá nhân,Sàn TMĐT,0.15,27000
+NV-38544,2024-04-09,Tây Nguyên,Office,2,296000.0,137000.0,0,Buôn Ma Thuột,Doanh nghiệp,Website,0.05,13000
+NV-44056,2025-05-13,Miền Bắc,Office,2,324000.0,166000.0,0,Hà Nội,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-24646,2024-07-05,Miền Bắc,Office,3,307000.0,134000.0,0,Hải Phòng,Doanh nghiệp,Sàn TMĐT,0.1,28000
+NV-38661,2025-02-25,Miền Bắc,Office,2,297000.0,129000.0,0,Hà Nội,Thành viên,Sàn TMĐT,0.0,21000
+NV-07417,2024-12-18,Tây Nguyên,Office,5,317000.0,159000.0,0,Đà Lạt,Thành viên,Website,0.15,15000
+NV-23199,2025-05-19,Miền Trung,Home,4,230000.0,97000.0,0,Huế,Doanh nghiệp,Sàn TMĐT,0.2,26000
+NV-29026,2025-11-16,Miền Bắc,Personal,3,166000.0,81000.0,0,Hải Phòng,Doanh nghiệp,Cửa hàng,0.05,5000
+NV-48774,2024-03-11,Miền Bắc,Tech,2,437000.0,193000.0,2,Hải Phòng,Doanh nghiệp,Sàn TMĐT,0.15,26000
+NV-39530,2025-11-26,Miền Nam,Office,4,308000.0,120000.0,0,Cần Thơ,Doanh nghiệp,Sàn TMĐT,0.15,22000
+NV-18182,2024-10-25,Miền Nam,Tech,2,469000.0,185000.0,0,Cần Thơ,Doanh nghiệp,Sàn TMĐT,0.1,24000
+NV-35328,2024-01-23,Miền Nam,Personal,1,159000.0,80000.0,0,Cần Thơ,Cá nhân,Sàn TMĐT,0.0,17000
+NV-40777,2025-02-13,Miền Bắc,Home,1,235000.0,128000.0,0,Hải Phòng,Doanh nghiệp,Sàn TMĐT,0.0,24000
+NV-46581,2025-07-11,Miền Bắc,Tech,6,448000.0,275000.0,0,Hải Phòng,Cá nhân,Cửa hàng,0.0,5000
+NV-48777,2024-09-17,Miền Nam,Tech,4,447000.0,193000.0,0,TP. HCM,Doanh nghiệp,Sàn TMĐT,0.05,19000
+NV-40997,2024-03-16,Miền Nam,Personal,3,168000.0,96000.0,0,Cần Thơ,Doanh nghiệp,Sàn TMĐT,0.0,24000
+NV-39672,2025-01-09,Miền Bắc,Office,4,328000.0,168000.0,0,Hải Phòng,Thành viên,Website,0.0,22000
+NV-12294,2025-11-12,Tây Nguyên,Office,7,294000.0,148000.0,0,Đà Lạt,Thành viên,Website,0.0,25000
+NV-23392,2025-05-29,Miền Nam,Tech,4,477000.0,239000.0,4,TP. HCM,Thành viên,Website,0.1,19000
+NV-08450,2025-04-15,Tây Nguyên,Personal,1,161000.0,72000.0,0,Đà Lạt,Thành viên,Cửa hàng,0.0,5000
+NV-05158,2024-09-16,Miền Nam,Personal,3,156000.0,77000.0,0,Cần Thơ,Cá nhân,Cửa hàng,0.0,5000
+NV-05453,2024-09-11,Miền Nam,Tech,3,444000.0,257000.0,0,Cần Thơ,Thành viên,Cửa hàng,0.15,5000
+NV-21990,2024-12-06,Miền Nam,Personal,2,173000.0,92000.0,0,Cần Thơ,Cá nhân,Cửa hàng,0.1,5000
+NV-11502,2025-09-25,Miền Bắc,Office,5,311000.0,144000.0,0,Hải Phòng,Doanh nghiệp,Cửa hàng,0.1,5000
+NV-22126,2024-06-08,Miền Bắc,Home,3,239000.0,118000.0,0,Hà Nội,Doanh nghiệp,Sàn TMĐT,0.15,14000
+NV-49369,2025-08-11,Miền Bắc,Personal,5,168000.0,98000.0,0,Hải Phòng,Doanh nghiệp,Website,0.1,23000
+NV-00382,2025-11-19,Miền Nam,Home,4,247000.0,131000.0,4,Cần Thơ,Thành viên,Sàn TMĐT,0.2,25000
+NV-10726,2025-07-29,Miền Nam,Office,2,290000.0,160000.0,0,Cần Thơ,Doanh nghiệp,Sàn TMĐT,0.0,21000
+NV-46298,2024-06-13,Miền Nam,Office,4,301000.0,154000.0,0,TP. HCM,Thành viên,Website,0.1,27000
+NV-05988,2024-11-08,Miền Bắc,Personal,6,167000.0,71000.0,0,Hải Phòng,Doanh nghiệp,Cửa hàng,0.1,5000
+NV-30560,2025-01-30,Miền Bắc,Tech,6,465000.0,222000.0,0,Hải Phòng,Cá nhân,Sàn TMĐT,0.0,17000
+NV-19382,2025-03-11,Miền Nam,Home,4,259000.0,103000.0,0,TP. HCM,Thành viên,Sàn TMĐT,0.15,24000
+NV-15959,2024-07-02,Miền Bắc,Personal,3,158000.0,69000.0,0,Hà Nội,Thành viên,Website,0.0,14000
+NV-04547,2024-04-14,Tây Nguyên,Home,4,260000.0,102000.0,0,Buôn Ma Thuột,Cá nhân,Website,0.1,17000
+NV-13147,2025-09-18,Miền Nam,Office,3,316000.0,167000.0,0,TP. HCM,Cá nhân,Website,0.0,28000
+NV-32122,2025-03-18,Miền Trung,Tech,7,446000.0,242000.0,0,Đà Nẵng,Cá nhân,Cửa hàng,0.0,5000
+NV-23794,2024-03-12,Tây Nguyên,Personal,4,161000.0,84000.0,0,Đà Lạt,Doanh nghiệp,Sàn TMĐT,0.05,27000
+NV-43595,2025-04-09,Miền Trung,Office,2,324000.0,160000.0,0,Đà Nẵng,Thành viên,Sàn TMĐT,0.1,15000
+NV-09538,2024-04-01,Miền Nam,Personal,7,176000.0,96000.0,0,Cần Thơ,Doanh nghiệp,Sàn TMĐT,0.15,24000
+NV-01821,2025-09-23,Miền Bắc,Office,5,305000.0,182000.0,0,Hà Nội,Thành viên,Cửa hàng,0.15,5000
+NV-20806,2025-06-10,Miền Trung,Tech,4,480000.0,204000.0,0,Huế,Thành viên,Sàn TMĐT,0.15,14000
+NV-30078,2024-07-23,Miền Nam,Office,2,301000.0,178000.0,0,Cần Thơ,Thành viên,Website,0.2,18000
+NV-39826,2025-10-04,Miền Nam,Office,6,319000.0,195000.0,0,TP. HCM,Doanh nghiệp,Cửa hàng,0.05,5000
+NV-01642,2025-05-29,Miền Bắc,Home,3,254000.0,136000.0,0,Hà Nội,Cá nhân,Sàn TMĐT,0.0,20000
+NV-03663,2024-12-11,Miền Trung,Home,5,235000.0,112000.0,0,Huế,Thành viên,Cửa hàng,0.0,5000
+NV-07662,2024-11-17,Miền Trung,Office,4,324000.0,132000.0,0,Đà Nẵng,Doanh nghiệp,Website,0.15,21000
+NV-41085,2024-10-29,Miền Bắc,Home,3,246000.0,146000.0,0,Hà Nội,Doanh nghiệp,Website,0.1,23000
+NV-35789,2024-03-30,Miền Nam,Home,1,259000.0,141000.0,0,Cần Thơ,Doanh nghiệp,Website,0.1,17000
+NV-23787,2024-07-03,Miền Nam,Home,6,253000.0,105000.0,0,Cần Thơ,Thành viên,Sàn TMĐT,0.0,13000
+NV-42338,2025-07-31,Tây Nguyên,Personal,3,175000.0,77000.0,0,Buôn Ma Thuột,Thành viên,Sàn TMĐT,0.0,28000
+NV-09057,2025-11-26,Miền Bắc,Home,5,231000.0,125000.0,0,Hải Phòng,Cá nhân,Website,0.0,26000
+NV-10366,2025-06-27,Miền Trung,Office,3,327000.0,204000.0,0,Huế,Thành viên,Cửa hàng,0.1,5000
+NV-00560,2025-03-31,Miền Bắc,Office,3,324000.0,185000.0,0,Hà Nội,Doanh nghiệp,Cửa hàng,0.1,5000
+NV-35009,2024-03-21,Miền Nam,Office,5,291000.0,153000.0,0,TP. HCM,Doanh nghiệp,Sàn TMĐT,0.1,17000
+NV-02040,2025-04-01,Miền Nam,Home,4,239000.0,104000.0,0,Cần Thơ,Doanh nghiệp,Cửa hàng,0.05,5000
+NV-23868,2024-02-11,Miền Trung,Office,4,294000.0,171000.0,0,Đà Nẵng,Doanh nghiệp,Sàn TMĐT,0.2,28000
+NV-44394,2024-10-03,Miền Bắc,Office,3,313000.0,156000.0,0,Hà Nội,Thành viên,Sàn TMĐT,0.15,17000
+NV-25040,2024-06-05,Miền Trung,Tech,3,453000.0,252000.0,0,Đà Nẵng,Doanh nghiệp,Website,0.2,16000
+NV-08065,2024-11-01,Miền Bắc,Home,6,254000.0,152000.0,0,Hà Nội,Cá nhân,Website,0.15,12000
+NV-30159,2024-11-18,Tây Nguyên,Personal,5,165000.0,73000.0,0,Đà Lạt,Doanh nghiệp,Website,0.0,18000
+NV-43233,2024-07-12,Miền Trung,Personal,1,164000.0,80000.0,0,Đà Nẵng,Cá nhân,Cửa hàng,0.15,5000
+NV-04885,2025-11-21,Miền Trung,Tech,10,441000.0,210000.0,0,Huế,Doanh nghiệp,Website,0.05,25000
+NV-14366,2024-12-30,Miền Nam,Tech,5,455000.0,201000.0,0,TP. HCM,Doanh nghiệp,Cửa hàng,0.1,5000
+NV-18605,2024-11-30,Miền Nam,Office,3,313000.0,160000.0,0,Cần Thơ,Cá nhân,Website,0.05,22000
+NV-23954,2025-10-03,Miền Trung,Tech,2,468000.0,216000.0,0,Huế,Thành viên,Sàn TMĐT,0.1,27000
+NV-18368,2025-08-13,Miền Nam,Personal,5,158000.0,84000.0,0,TP. HCM,Cá nhân,Sàn TMĐT,0.05,26000
+NV-43361,2025-12-17,Miền Nam,Home,3,256000.0,160000.0,0,TP. HCM,Doanh nghiệp,Sàn TMĐT,0.0,16000
+NV-30167,2025-10-07,Miền Bắc,Personal,5,154000.0,65000.0,0,Hà Nội,Cá nhân,Cửa hàng,0.0,5000
+NV-08578,2024-02-16,Miền Bắc,Office,4,318000.0,163000.0,0,Hải Phòng,Thành viên,Website,0.05,13000
+NV-23779,2025-09-10,Miền Trung,Personal,4,159000.0,88000.0,0,Đà Nẵng,Doanh nghiệp,Website,0.15,28000
+NV-35759,2025-07-27,Miền Nam,Tech,5,440000.0,245000.0,5,Cần Thơ,Doanh nghiệp,Website,0.05,20000
+NV-34816,2024-09-21,Miền Bắc,Office,2,324000.0,161000.0,0,Hải Phòng,Cá nhân,Sàn TMĐT,0.05,13000
+NV-26583,2025-09-21,Miền Nam,Tech,5,443000.0,235000.0,0,TP. HCM,Thành viên,Website,0.05,17000
+NV-35441,2025-07-16,Miền Nam,Office,3,298000.0,119000.0,0,TP. HCM,Cá nhân,Website,0.05,25000
+NV-19153,2024-01-16,Miền Bắc,Personal,4,167000.0,92000.0,0,Hà Nội,Doanh nghiệp,Sàn TMĐT,0.0,25000
+NV-06638,2024-12-11,Miền Nam,Home,3,235000.0,117000.0,0,Cần Thơ,Doanh nghiệp,Sàn TMĐT,0.0,28000
+NV-35532,2024-08-02,Miền Bắc,Home,4,250000.0,133000.0,0,Hà Nội,Cá nhân,Sàn TMĐT,0.2,27000
+NV-06951,2025-08-21,Miền Bắc,Tech,5,451000.0,288000.0,0,Hà Nội,Cá nhân,Cửa hàng,0.1,5000
+NV-44426,2025-11-11,Miền Trung,Personal,4,166000.0,96000.0,0,Huế,Thành viên,Cửa hàng,0.0,5000
+NV-31730,2025-11-18,Miền Bắc,Home,3,242000.0,132000.0,0,Hải Phòng,Thành viên,Sàn TMĐT,0.15,18000
+NV-03591,2024-04-18,Miền Nam,Office,5,313000.0,124000.0,0,TP. HCM,Doanh nghiệp,Sàn TMĐT,0.1,20000
+NV-01923,2025-09-30,Miền Trung,Home,4,252000.0,113000.0,0,Huế,Thành viên,Sàn TMĐT,0.0,25000
+NV-47090,2024-06-28,Miền Bắc,Tech,3,450000.0,284000.0,0,Hải Phòng,Cá nhân,Website,0.0,17000
+NV-24107,2024-12-12,Tây Nguyên,Tech,6,428000.0,248000.0,0,Đà Lạt,Doanh nghiệp,Sàn TMĐT,0.0,12000
+NV-42727,2025-12-31,Miền Nam,Home,5,236000.0,122000.0,0,Cần Thơ,Cá nhân,Website,0.0,21000
+NV-17201,2025-11-07,Miền Nam,Tech,7,478000.0,304000.0,0,Cần Thơ,Cá nhân,Website,0.0,12000
+NV-05883,2024-01-13,Miền Nam,Tech,3,452000.0,270000.0,0,Cần Thơ,Thành viên,Sàn TMĐT,0.1,22000
+NV-03821,2024-01-28,Miền Nam,Tech,4,477000.0,291000.0,0,Cần Thơ,Doanh nghiệp,Sàn TMĐT,0.0,28000
+NV-23863,2024-02-29,Miền Nam,Personal,4,163000.0,74000.0,0,TP. HCM,Thành viên,Cửa hàng,0.05,5000
+NV-20405,2024-04-06,Miền Nam,Office,3,300000.0,135000.0,0,TP. HCM,Cá nhân,Sàn TMĐT,0.05,27000
+NV-04489,2024-01-28,Miền Trung,Tech,4,470000.0,232000.0,0,Huế,Doanh nghiệp,Website,0.0,13000
+NV-06900,2024-10-11,Miền Nam,Office,1,292000.0,141000.0,0,TP. HCM,Cá nhân,Sàn TMĐT,0.15,21000
+NV-17243,2025-03-18,Miền Nam,Home,2,261000.0,161000.0,0,Cần Thơ,Doanh nghiệp,Website,0.0,22000
+NV-12630,2025-06-02,Miền Bắc,Home,5,250000.0,139000.0,0,Hà Nội,Thành viên,Sàn TMĐT,0.05,13000
+NV-27930,2024-04-11,Miền Bắc,Home,3,249000.0,143000.0,0,Hà Nội,Thành viên,Cửa hàng,0.0,5000
+NV-06576,2024-08-10,Miền Nam,Tech,6,433000.0,272000.0,0,TP. HCM,Cá nhân,Cửa hàng,0.15,5000
+NV-03096,2024-04-13,Miền Bắc,Personal,3,162000.0,87000.0,3,Hà Nội,Doanh nghiệp,Cửa hàng,0.05,5000
+NV-47832,2025-08-21,Miền Nam,Home,3,262000.0,111000.0,0,Cần Thơ,Cá nhân,Sàn TMĐT,0.05,22000
+NV-28541,2024-11-24,Miền Bắc,Tech,4,480000.0,230000.0,0,Hải Phòng,Thành viên,Cửa hàng,0.05,5000
+NV-21804,2024-01-09,Miền Nam,Home,5,249000.0,132000.0,5,Cần Thơ,Doanh nghiệp,Website,0.1,18000
+NV-25887,2024-10-14,Miền Trung,Office,7,315000.0,199000.0,0,Đà Nẵng,Thành viên,Cửa hàng,0.05,5000
+NV-35631,2025-07-12,Miền Nam,Home,3,244000.0,140000.0,0,TP. HCM,Cá nhân,Sàn TMĐT,0.15,21000
+NV-30337,2025-09-07,Miền Bắc,Tech,4,458000.0,272000.0,0,Hải Phòng,Thành viên,Cửa hàng,0.0,5000
+NV-23436,2025-11-06,Miền Bắc,Personal,3,162000.0,72000.0,0,Hải Phòng,Cá nhân,Cửa hàng,0.0,5000
+NV-19295,2024-05-15,Miền Nam,Tech,6,477000.0,191000.0,0,TP. HCM,Doanh nghiệp,Website,0.1,28000
+NV-26201,2025-11-25,Miền Trung,Personal,4,163000.0,79000.0,0,Đà Nẵng,Cá nhân,Cửa hàng,0.0,5000
+NV-35748,2024-10-08,Miền Nam,Personal,3,163000.0,95000.0,0,TP. HCM,Thành viên,Cửa hàng,0.0,5000
+NV-03172,2024-09-10,Miền Nam,Personal,4,160000.0,94000.0,0,Cần Thơ,Doanh nghiệp,Sàn TMĐT,0.15,14000
+NV-29096,2024-03-10,Miền Nam,Tech,6,478000.0,258000.0,0,Cần Thơ,Thành viên,Cửa hàng,0.15,5000
+NV-43938,2025-11-08,Miền Nam,Office,6,327000.0,187000.0,0,Cần Thơ,Thành viên,Cửa hàng,0.05,5000
+NV-45660,2025-02-24,Miền Bắc,Personal,2,176000.0,109000.0,0,Hà Nội,Thành viên,Cửa hàng,0.15,5000
+NV-25926,2025-11-03,Miền Bắc,Home,4,233000.0,110000.0,0,Hà Nội,Doanh nghiệp,Website,0.15,14000
+NV-46804,2024-11-08,Miền Trung,Office,3,296000.0,137000.0,0,Đà Nẵng,Thành viên,Website,0.0,13000
+NV-33690,2025-05-15,Miền Trung,Personal,2,169000.0,81000.0,0,Huế,Thành viên,Cửa hàng,0.0,5000
+NV-13152,2025-12-28,Tây Nguyên,Tech,2,447000.0,196000.0,0,Buôn Ma Thuột,Thành viên,Cửa hàng,0.2,5000
+NV-11434,2025-08-13,Miền Bắc,Home,2,250000.0,134000.0,0,Hà Nội,Cá nhân,Website,0.15,15000
+NV-15130,2024-01-31,Miền Nam,Home,4,249000.0,102000.0,0,TP. HCM,Thành viên,Website,0.05,28000
+NV-14977,2025-05-31,Miền Bắc,Personal,1,164000.0,105000.0,0,Hà Nội,Thành viên,Cửa hàng,0.15,5000
+NV-49627,2025-11-10,Miền Nam,Personal,5,158000.0,85000.0,0,Cần Thơ,Doanh nghiệp,Website,0.15,21000
+NV-46638,2025-11-14,Miền Trung,Home,8,236000.0,138000.0,0,Huế,Thành viên,Sàn TMĐT,0.1,28000
+NV-27775,2025-04-12,Miền Bắc,Home,1,237000.0,96000.0,0,Hà Nội,Doanh nghiệp,Sàn TMĐT,0.0,19000
+NV-16210,2024-06-29,Miền Bắc,Office,4,323000.0,142000.0,0,Hà Nội,Cá nhân,Cửa hàng,0.1,5000
+NV-22934,2025-12-22,Miền Nam,Home,7,259000.0,161000.0,0,TP. HCM,Cá nhân,Cửa hàng,0.0,5000
+NV-23648,2024-05-03,Miền Nam,Office,4,312000.0,167000.0,4,TP. HCM,Thành viên,Cửa hàng,0.0,5000
+NV-32695,2024-10-06,Miền Trung,Office,3,309000.0,140000.0,0,Đà Nẵng,Thành viên,Sàn TMĐT,0.0,17000
+NV-38834,2024-03-17,Miền Nam,Office,5,302000.0,170000.0,0,Cần Thơ,Thành viên,Sàn TMĐT,0.0,17000
+NV-14996,2025-03-19,Miền Bắc,Tech,6,458000.0,211000.0,6,Hà Nội,Cá nhân,Website,0.0,25000
+NV-38520,2025-07-20,Miền Nam,Tech,5,453000.0,205000.0,0,TP. HCM,Thành viên,Cửa hàng,0.0,5000
+NV-36757,2024-02-03,Miền Nam,Tech,4,459000.0,213000.0,4,Cần Thơ,Doanh nghiệp,Cửa hàng,0.15,5000
+NV-25188,2025-09-09,Miền Nam,Office,2,313000.0,186000.0,0,TP. HCM,Thành viên,Sàn TMĐT,0.05,25000
+NV-34611,2024-04-05,Miền Trung,Office,3,331000.0,163000.0,0,Huế,Doanh nghiệp,Website,0.0,13000
+NV-30705,2025-07-01,Miền Nam,Office,1,327000.0,198000.0,0,Cần Thơ,Cá nhân,Website,0.1,19000
+NV-15762,2024-11-08,Miền Nam,Office,2,299000.0,152000.0,0,TP. HCM,Cá nhân,Sàn TMĐT,0.0,25000
+NV-28861,2025-08-03,Miền Bắc,Tech,1,456000.0,245000.0,0,Hà Nội,Thành viên,Sàn TMĐT,0.0,16000
+NV-21491,2024-08-23,Miền Nam,Tech,2,478000.0,227000.0,0,TP. HCM,Thành viên,Website,0.0,17000
+NV-12998,2024-07-09,Tây Nguyên,Tech,2,434000.0,223000.0,0,Đà Lạt,Doanh nghiệp,Sàn TMĐT,0.0,14000
+NV-38759,2025-08-14,Miền Nam,Home,2,248000.0,152000.0,0,TP. HCM,Doanh nghiệp,Cửa hàng,0.05,5000
+NV-37079,2024-11-04,Tây Nguyên,Home,3,260000.0,130000.0,0,Đà Lạt,Thành viên,Cửa hàng,0.0,5000
+NV-48564,2024-01-12,Miền Nam,Home,3,260000.0,122000.0,0,Cần Thơ,Cá nhân,Website,0.15,21000
+NV-34621,2024-04-19,Miền Bắc,Tech,1,430000.0,224000.0,0,Hải Phòng,Thành viên,Cửa hàng,0.0,5000
+NV-30156,2024-03-10,Miền Nam,Tech,2,436000.0,204000.0,0,Cần Thơ,Doanh nghiệp,Cửa hàng,0.05,5000
+NV-05328,2024-10-17,Miền Nam,Personal,4,157000.0,77000.0,0,Cần Thơ,Thành viên,Cửa hàng,0.05,5000
+NV-42784,2024-07-15,Miền Nam,Office,6,289000.0,145000.0,0,Cần Thơ,Thành viên,Website,0.0,23000
+NV-15934,2025-11-22,Miền Bắc,Personal,6,158000.0,100000.0,0,Hải Phòng,Cá nhân,Website,0.0,23000
+NV-23371,2025-04-18,Miền Nam,Home,5,252000.0,101000.0,0,TP. HCM,Thành viên,Cửa hàng,0.05,5000
+NV-38120,2025-01-28,Miền Trung,Home,4,238000.0,96000.0,0,Đà Nẵng,Cá nhân,Sàn TMĐT,0.05,15000
+NV-42858,2025-07-30,Miền Nam,Home,2,244000.0,110000.0,0,Cần Thơ,Thành viên,Website,0.0,12000
+NV-03317,2024-08-04,Miền Nam,Personal,4,169000.0,67000.0,0,Cần Thơ,Cá nhân,Sàn TMĐT,0.15,20000
+NV-32902,2024-01-04,Miền Nam,Office,5,290000.0,165000.0,5,TP. HCM,Doanh nghiệp,Sàn TMĐT,0.05,13000
+NV-25924,2024-09-27,Miền Nam,Home,3,243000.0,128000.0,0,Cần Thơ,Thành viên,Website,0.15,12000
+NV-06607,2024-05-31,Miền Trung,Home,3,262000.0,145000.0,0,Đà Nẵng,Thành viên,Cửa hàng,0.1,5000
+NV-18714,2024-08-23,Miền Nam,Tech,2,460000.0,230000.0,0,Cần Thơ,Thành viên,Sàn TMĐT,0.0,17000
+NV-05719,2025-07-08,Miền Nam,Personal,5,162000.0,95000.0,0,Cần Thơ,Cá nhân,Sàn TMĐT,0.0,23000
+NV-10663,2024-02-25,Miền Trung,Personal,3,172000.0,102000.0,0,Huế,Doanh nghiệp,Website,0.0,14000
+NV-05861,2025-08-24,Miền Bắc,Personal,2,156000.0,75000.0,0,Hà Nội,Thành viên,Website,0.1,16000
+NV-44695,2025-01-20,Miền Nam,Office,3,307000.0,127000.0,0,TP. HCM,Thành viên,Sàn TMĐT,0.0,22000
+NV-24052,2025-12-25,Miền Nam,Tech,4,432000.0,188000.0,0,Cần Thơ,Thành viên,Website,0.15,26000
+NV-15683,2024-05-08,Miền Bắc,Personal,4,167000.0,106000.0,0,Hải Phòng,Thành viên,Cửa hàng,0.2,5000
+NV-43875,2024-07-08,Miền Nam,Personal,3,166000.0,106000.0,0,Cần Thơ,Thành viên,Website,0.0,23000
+NV-36091,2025-11-09,Miền Bắc,Office,6,325000.0,174000.0,0,Hải Phòng,Doanh nghiệp,Sàn TMĐT,0.0,15000
+NV-02133,2025-08-20,Miền Bắc,Home,5,261000.0,159000.0,0,Hà Nội,Thành viên,Website,0.0,17000
+NV-48003,2025-07-27,Miền Nam,Office,5,293000.0,183000.0,0,TP. HCM,Thành viên,Cửa hàng,0.05,5000
+NV-08524,2025-02-01,Miền Trung,Home,4,261000.0,138000.0,0,Huế,Doanh nghiệp,Website,0.1,19000
+NV-42682,2024-11-07,Miền Nam,Office,5,322000.0,194000.0,0,TP. HCM,Doanh nghiệp,Sàn TMĐT,0.0,25000
+NV-38631,2024-08-06,Miền Bắc,Personal,6,166000.0,82000.0,0,Hải Phòng,Thành viên,Cửa hàng,0.0,5000
+NV-08901,2025-12-04,Tây Nguyên,Home,4,236000.0,96000.0,0,Đà Lạt,Doanh nghiệp,Sàn TMĐT,0.15,27000
+NV-43589,2024-07-29,Miền Trung,Tech,4,480000.0,197000.0,0,Đà Nẵng,Cá nhân,Cửa hàng,0.0,5000
+NV-37287,2024-07-05,Miền Nam,Home,4,234000.0,106000.0,0,Cần Thơ,Doanh nghiệp,Sàn TMĐT,0.2,26000
+NV-38541,2025-03-14,Miền Trung,Home,3,252000.0,155000.0,0,Đà Nẵng,Thành viên,Cửa hàng,0.15,5000
+NV-02971,2024-11-06,Miền Bắc,Personal,5,159000.0,98000.0,0,Hải Phòng,Thành viên,Cửa hàng,0.05,5000
+NV-35673,2025-03-24,Miền Bắc,Personal,5,170000.0,93000.0,0,Hà Nội,Doanh nghiệp,Website,0.0,17000
+NV-13423,2025-10-02,Miền Nam,Office,5,319000.0,173000.0,0,TP. HCM,Cá nhân,Website,0.0,27000
+NV-19753,2024-05-29,Miền Bắc,Home,5,244000.0,150000.0,0,Hải Phòng,Thành viên,Cửa hàng,0.05,5000
+NV-46537,2025-07-24,Miền Trung,Office,8,328000.0,191000.0,0,Huế,Thành viên,Website,0.05,23000
+NV-37823,2025-04-08,Miền Bắc,Office,4,313000.0,157000.0,0,Hải Phòng,Doanh nghiệp,Website,0.0,23000
+NV-27456,2025-07-02,Miền Bắc,Personal,5,159000.0,71000.0,0,Hà Nội,Doanh nghiệp,Cửa hàng,0.05,5000
+NV-26986,2024-09-20,Miền Trung,Office,4,312000.0,142000.0,0,Đà Nẵng,Doanh nghiệp,Website,0.1,25000
+NV-06727,2025-01-11,Miền Bắc,Personal,2,163000.0,86000.0,0,Hà Nội,Doanh nghiệp,Website,0.0,24000
+NV-00053,2025-03-27,Miền Nam,Home,6,254000.0,118000.0,0,TP. HCM,Thành viên,Website,0.05,16000
+NV-15109,2025-10-21,Miền Nam,Office,8,290000.0,170000.0,0,TP. HCM,Thành viên,Cửa hàng,0.05,5000
+NV-21485,2025-12-28,Tây Nguyên,Tech,5,455000.0,248000.0,0,Buôn Ma Thuột,Thành viên,Sàn TMĐT,0.0,21000
+NV-34444,2024-08-18,Tây Nguyên,Home,3,257000.0,142000.0,0,Buôn Ma Thuột,Doanh nghiệp,Website,0.2,21000
+NV-19819,2025-12-12,Miền Nam,Home,8,262000.0,120000.0,0,TP. HCM,Thành viên,Website,0.0,12000
+NV-36482,2025-10-22,Miền Trung,Home,7,259000.0,121000.0,0,Huế,Doanh nghiệp,Cửa hàng,0.05,5000
+NV-28321,2025-03-22,Miền Nam,Home,5,231000.0,106000.0,0,Cần Thơ,Doanh nghiệp,Cửa hàng,0.05,5000
+NV-46528,2025-04-14,Miền Nam,Office,3,297000.0,177000.0,0,TP. HCM,Thành viên,Cửa hàng,0.0,5000
+NV-18298,2024-02-24,Miền Nam,Office,3,290000.0,171000.0,0,TP. HCM,Thành viên,Cửa hàng,0.15,5000
+NV-37797,2025-05-24,Tây Nguyên,Personal,2,169000.0,69000.0,0,Buôn Ma Thuột,Thành viên,Website,0.1,15000
+NV-00746,2024-10-09,Miền Nam,Office,3,315000.0,158000.0,3,TP. HCM,Cá nhân,Sàn TMĐT,0.1,28000
+NV-13221,2025-09-05,Miền Nam,Home,4,255000.0,105000.0,0,Cần Thơ,Thành viên,Sàn TMĐT,0.0,15000
+NV-43075,2024-04-29,Miền Bắc,Office,2,315000.0,125000.0,0,Hải Phòng,Thành viên,Website,0.15,17000
+NV-24999,2024-06-18,Miền Bắc,Office,3,331000.0,201000.0,0,Hà Nội,Cá nhân,Website,0.0,15000
+NV-45833,2024-04-07,Miền Bắc,Tech,3,434000.0,195000.0,0,Hà Nội,Cá nhân,Sàn TMĐT,0.2,17000
+NV-07749,2024-11-09,Miền Bắc,Home,2,233000.0,141000.0,0,Hà Nội,Thành viên,Website,0.0,25000
+NV-22523,2024-11-22,Miền Bắc,Office,3,320000.0,199000.0,0,Hà Nội,Cá nhân,Cửa hàng,0.0,5000
+NV-34780,2025-06-17,Miền Bắc,Personal,4,174000.0,80000.0,0,Hải Phòng,Cá nhân,Cửa hàng,0.1,5000
+NV-13037,2025-10-15,Miền Nam,Office,6,317000.0,197000.0,0,TP. HCM,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-09357,2025-09-22,Tây Nguyên,Personal,2,169000.0,75000.0,0,Buôn Ma Thuột,Doanh nghiệp,Sàn TMĐT,0.0,12000
+NV-29947,2024-08-27,Miền Bắc,Tech,3,442000.0,246000.0,0,Hải Phòng,Doanh nghiệp,Sàn TMĐT,0.05,27000
+NV-47350,2024-04-08,Miền Nam,Home,2,254000.0,145000.0,0,TP. HCM,Doanh nghiệp,Sàn TMĐT,0.1,12000
+NV-21741,2024-04-20,Miền Nam,Home,3,230000.0,106000.0,0,TP. HCM,Doanh nghiệp,Website,0.0,15000
+NV-10035,2024-12-05,Miền Nam,Tech,9,425000.0,180000.0,0,TP. HCM,Doanh nghiệp,Website,0.0,26000
+NV-45508,2025-06-14,Tây Nguyên,Office,4,313000.0,160000.0,0,Buôn Ma Thuột,Thành viên,Sàn TMĐT,0.1,19000
+NV-12409,2025-05-13,Miền Nam,Tech,5,477000.0,237000.0,0,TP. HCM,Cá nhân,Cửa hàng,0.0,5000
+NV-35491,2024-10-05,Tây Nguyên,Home,3,230000.0,143000.0,0,Buôn Ma Thuột,Cá nhân,Website,0.0,18000
+NV-41938,2024-01-21,Miền Trung,Tech,2,477000.0,283000.0,0,Huế,Thành viên,Website,0.0,27000
+NV-21186,2025-02-21,Tây Nguyên,Tech,3,427000.0,188000.0,0,Buôn Ma Thuột,Doanh nghiệp,Sàn TMĐT,0.05,15000
+NV-03116,2025-04-13,Miền Nam,Office,7,316000.0,169000.0,0,TP. HCM,Thành viên,Cửa hàng,0.15,5000
+NV-23071,2024-08-28,Tây Nguyên,Home,5,259000.0,102000.0,0,Buôn Ma Thuột,Cá nhân,Sàn TMĐT,0.2,18000
+NV-37402,2024-06-08,Miền Nam,Home,4,253000.0,160000.0,4,TP. HCM,Thành viên,Cửa hàng,0.05,5000
+NV-38183,2025-03-21,Miền Nam,Tech,4,451000.0,232000.0,0,TP. HCM,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-49210,2025-11-17,Miền Trung,Office,9,298000.0,167000.0,9,Huế,Thành viên,Website,0.0,27000
+NV-06560,2025-02-16,Tây Nguyên,Tech,2,448000.0,253000.0,0,Đà Lạt,Cá nhân,Cửa hàng,0.0,5000
+NV-17285,2024-06-28,Miền Bắc,Office,8,298000.0,149000.0,0,Hải Phòng,Thành viên,Cửa hàng,0.0,5000
+NV-23835,2024-06-24,Miền Bắc,Tech,2,483000.0,201000.0,0,Hà Nội,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-20630,2025-10-30,Miền Nam,Home,5,241000.0,131000.0,5,TP. HCM,Doanh nghiệp,Website,0.05,26000
+NV-31241,2025-04-30,Miền Nam,Tech,4,453000.0,266000.0,0,Cần Thơ,Thành viên,Cửa hàng,0.05,5000
+NV-17211,2024-08-20,Miền Trung,Personal,1,160000.0,63000.0,0,Huế,Thành viên,Sàn TMĐT,0.05,16000
+NV-48359,2025-05-23,Miền Nam,Tech,5,434000.0,268000.0,0,Cần Thơ,Doanh nghiệp,Sàn TMĐT,0.15,18000
+NV-41048,2024-06-02,Miền Bắc,Home,5,244000.0,134000.0,0,Hà Nội,Doanh nghiệp,Sàn TMĐT,0.0,22000
+NV-49331,2025-04-02,Miền Nam,Home,6,240000.0,106000.0,0,TP. HCM,Thành viên,Sàn TMĐT,0.1,24000
+NV-45752,2024-05-10,Miền Bắc,Home,2,234000.0,142000.0,0,Hải Phòng,Cá nhân,Website,0.0,19000
+NV-09704,2025-08-31,Miền Nam,Home,2,238000.0,139000.0,0,Cần Thơ,Cá nhân,Sàn TMĐT,0.1,17000
+NV-26254,2024-09-25,Tây Nguyên,Personal,4,156000.0,61000.0,0,Buôn Ma Thuột,Doanh nghiệp,Website,0.15,18000
+NV-34671,2025-07-13,Miền Nam,Tech,5,448000.0,241000.0,0,Cần Thơ,Cá nhân,Cửa hàng,0.0,5000
+NV-30383,2024-07-04,Miền Nam,Tech,5,446000.0,234000.0,0,TP. HCM,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-49307,2024-01-04,Tây Nguyên,Personal,3,155000.0,92000.0,0,Buôn Ma Thuột,Cá nhân,Website,0.1,13000
+NV-10174,2025-04-29,Miền Nam,Personal,5,158000.0,79000.0,0,TP. HCM,Doanh nghiệp,Sàn TMĐT,0.0,16000
+NV-44740,2024-08-14,Miền Bắc,Office,4,326000.0,188000.0,0,Hải Phòng,Thành viên,Sàn TMĐT,0.05,20000
+NV-46433,2024-07-23,Miền Trung,Personal,2,155000.0,75000.0,0,Đà Nẵng,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-04746,2024-09-22,Miền Nam,Office,6,303000.0,125000.0,0,Cần Thơ,Cá nhân,Website,0.05,14000
+NV-48620,2024-12-08,Miền Trung,Home,4,230000.0,99000.0,0,Huế,Thành viên,Sàn TMĐT,0.0,14000
+NV-10860,2025-04-05,Miền Bắc,Office,7,328000.0,129000.0,0,Hải Phòng,Thành viên,Sàn TMĐT,0.0,17000
+NV-28650,2024-05-22,Miền Bắc,Tech,6,468000.0,293000.0,0,Hà Nội,Doanh nghiệp,Website,0.0,20000
+NV-02543,2025-06-16,Miền Bắc,Personal,2,158000.0,97000.0,0,Hải Phòng,Doanh nghiệp,Website,0.15,22000
+NV-10886,2025-09-10,Miền Bắc,Home,4,238000.0,121000.0,0,Hải Phòng,Thành viên,Cửa hàng,0.1,5000
+NV-20891,2024-06-30,Miền Nam,Tech,4,457000.0,217000.0,0,Cần Thơ,Thành viên,Cửa hàng,0.15,5000
+NV-19634,2025-12-02,Miền Bắc,Home,6,231000.0,101000.0,0,Hải Phòng,Doanh nghiệp,Cửa hàng,0.1,5000
+NV-15555,2025-07-15,Miền Nam,Office,4,326000.0,130000.0,0,Cần Thơ,Doanh nghiệp,Sàn TMĐT,0.0,24000
+NV-26939,2025-06-27,Miền Bắc,Tech,2,448000.0,269000.0,2,Hải Phòng,Cá nhân,Website,0.05,17000
+NV-22517,2024-11-05,Miền Nam,Office,3,289000.0,122000.0,0,Cần Thơ,Doanh nghiệp,Sàn TMĐT,0.1,19000
+NV-41070,2025-12-26,Miền Nam,Office,6,310000.0,141000.0,0,Cần Thơ,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-18296,2024-05-28,Miền Bắc,Tech,3,473000.0,285000.0,0,Hà Nội,Cá nhân,Website,0.0,14000
+NV-28311,2024-04-24,Miền Trung,Tech,1,436000.0,195000.0,0,Đà Nẵng,Doanh nghiệp,Website,0.1,23000
+NV-07456,2024-10-18,Tây Nguyên,Tech,3,439000.0,223000.0,0,Đà Lạt,Cá nhân,Website,0.1,16000
+NV-48298,2025-09-19,Miền Nam,Personal,6,163000.0,96000.0,0,TP. HCM,Doanh nghiệp,Website,0.15,17000
+NV-06883,2025-06-10,Miền Nam,Home,1,250000.0,136000.0,0,TP. HCM,Doanh nghiệp,Cửa hàng,0.05,5000
+NV-45735,2024-02-21,Tây Nguyên,Personal,6,165000.0,76000.0,0,Buôn Ma Thuột,Cá nhân,Cửa hàng,0.1,5000
+NV-23248,2025-06-02,Miền Nam,Tech,7,485000.0,195000.0,0,TP. HCM,Thành viên,Website,0.15,27000
+NV-15244,2025-02-24,Miền Bắc,Tech,1,466000.0,231000.0,0,Hải Phòng,Thành viên,Cửa hàng,0.15,5000
+NV-41763,2024-02-24,Miền Bắc,Office,2,322000.0,155000.0,0,Hà Nội,Thành viên,Cửa hàng,0.0,5000
+NV-09128,2025-03-28,Miền Bắc,Tech,3,483000.0,193000.0,0,Hải Phòng,Cá nhân,Cửa hàng,0.15,5000
+NV-03556,2025-06-20,Miền Nam,Tech,6,467000.0,272000.0,0,TP. HCM,Cá nhân,Sàn TMĐT,0.1,21000
+NV-15097,2024-02-12,Miền Nam,Office,2,307000.0,174000.0,0,Cần Thơ,Thành viên,Website,0.1,15000
+NV-16368,2025-12-07,Miền Trung,Personal,7,170000.0,84000.0,0,Đà Nẵng,Doanh nghiệp,Sàn TMĐT,0.2,21000
+NV-42164,2024-04-18,Miền Nam,Home,2,258000.0,142000.0,0,Cần Thơ,Cá nhân,Sàn TMĐT,0.0,25000
+NV-14946,2024-10-09,Miền Bắc,Tech,5,447000.0,184000.0,0,Hà Nội,Thành viên,Cửa hàng,0.0,5000
+NV-41533,2024-03-06,Miền Bắc,Home,3,235000.0,148000.0,0,Hà Nội,Cá nhân,Website,0.0,27000
+NV-30609,2024-09-25,Miền Nam,Office,2,298000.0,149000.0,0,Cần Thơ,Thành viên,Website,0.15,21000
+NV-21737,2024-01-24,Miền Trung,Tech,2,456000.0,228000.0,0,Huế,Doanh nghiệp,Website,0.05,28000
+NV-02954,2024-11-20,Miền Trung,Personal,7,173000.0,106000.0,0,Đà Nẵng,Cá nhân,Website,0.0,21000
+NV-29746,2025-08-05,Miền Bắc,Home,2,230000.0,113000.0,0,Hải Phòng,Thành viên,Website,0.0,12000
+NV-36275,2025-05-16,Miền Nam,Home,6,238000.0,126000.0,6,Cần Thơ,Doanh nghiệp,Website,0.2,22000
+NV-07795,2024-04-28,Tây Nguyên,Office,5,317000.0,194000.0,0,Đà Lạt,Doanh nghiệp,Website,0.05,28000
+NV-32929,2024-02-23,Miền Nam,Office,4,296000.0,170000.0,0,TP. HCM,Doanh nghiệp,Sàn TMĐT,0.05,15000
+NV-08759,2024-04-08,Miền Bắc,Home,6,243000.0,150000.0,0,Hà Nội,Cá nhân,Website,0.1,12000
+NV-29898,2025-01-24,Miền Nam,Tech,6,449000.0,256000.0,0,TP. HCM,Doanh nghiệp,Cửa hàng,0.2,5000
+NV-34590,2025-03-05,Tây Nguyên,Tech,1,454000.0,259000.0,0,Đà Lạt,Doanh nghiệp,Sàn TMĐT,0.1,23000
+NV-21230,2024-02-17,Miền Nam,Home,5,250000.0,99000.0,0,TP. HCM,Doanh nghiệp,Cửa hàng,0.1,5000
+NV-10723,2025-01-14,Miền Bắc,Tech,2,487000.0,200000.0,0,Hà Nội,Cá nhân,Cửa hàng,0.1,5000
+NV-20643,2025-07-03,Miền Nam,Personal,5,175000.0,98000.0,0,TP. HCM,Thành viên,Sàn TMĐT,0.0,25000
+NV-15218,2024-09-04,Miền Nam,Office,6,303000.0,189000.0,0,TP. HCM,Doanh nghiệp,Website,0.0,26000
+NV-49522,2024-03-26,Tây Nguyên,Home,1,255000.0,120000.0,0,Đà Lạt,Cá nhân,Cửa hàng,0.0,5000
+NV-20468,2025-09-10,Miền Trung,Home,2,234000.0,125000.0,0,Đà Nẵng,Cá nhân,Sàn TMĐT,0.1,12000
+NV-02978,2025-03-04,Miền Nam,Home,4,253000.0,145000.0,0,Cần Thơ,Doanh nghiệp,Website,0.1,12000
+NV-22112,2024-02-12,Tây Nguyên,Tech,3,485000.0,194000.0,0,Buôn Ma Thuột,Doanh nghiệp,Website,0.0,24000
+NV-13321,2024-07-04,Tây Nguyên,Office,3,315000.0,160000.0,0,Buôn Ma Thuột,Thành viên,Sàn TMĐT,0.0,15000
+NV-37937,2025-11-15,Miền Nam,Personal,7,166000.0,81000.0,0,TP. HCM,Thành viên,Website,0.2,16000
+NV-41398,2025-05-25,Miền Trung,Tech,4,481000.0,298000.0,0,Huế,Doanh nghiệp,Website,0.05,14000
+NV-29810,2024-07-21,Miền Trung,Office,2,320000.0,164000.0,0,Đà Nẵng,Doanh nghiệp,Cửa hàng,0.05,5000
+NV-02866,2024-11-14,Miền Trung,Tech,4,467000.0,278000.0,0,Huế,Cá nhân,Cửa hàng,0.15,5000
+NV-17732,2024-03-23,Miền Nam,Tech,2,428000.0,200000.0,0,Cần Thơ,Doanh nghiệp,Website,0.15,18000
+NV-21961,2024-11-25,Miền Nam,Personal,2,169000.0,69000.0,0,Cần Thơ,Doanh nghiệp,Sàn TMĐT,0.0,26000
+NV-25344,2024-05-20,Miền Nam,Office,2,308000.0,137000.0,0,TP. HCM,Doanh nghiệp,Website,0.0,24000
+NV-46166,2025-06-09,Tây Nguyên,Tech,5,449000.0,275000.0,0,Buôn Ma Thuột,Thành viên,Cửa hàng,0.05,5000
+NV-30381,2025-09-07,Miền Nam,Personal,3,157000.0,73000.0,0,Cần Thơ,Cá nhân,Website,0.1,28000
+NV-10282,2025-07-08,Miền Nam,Office,4,325000.0,183000.0,0,Cần Thơ,Thành viên,Website,0.0,15000
+NV-15968,2024-06-26,Miền Trung,Home,4,228000.0,136000.0,0,Huế,Thành viên,Cửa hàng,0.1,5000
+NV-01286,2025-05-24,Miền Bắc,Home,5,246000.0,118000.0,0,Hải Phòng,Thành viên,Sàn TMĐT,0.15,13000
+NV-05367,2024-12-24,Miền Bắc,Tech,7,472000.0,248000.0,0,Hải Phòng,Thành viên,Sàn TMĐT,0.1,19000
+NV-09778,2025-11-05,Miền Bắc,Home,2,245000.0,98000.0,0,Hà Nội,Thành viên,Website,0.1,16000
+NV-42324,2024-09-05,Miền Trung,Personal,5,174000.0,74000.0,0,Huế,Cá nhân,Sàn TMĐT,0.0,13000
+NV-04707,2024-01-12,Miền Nam,Office,4,303000.0,134000.0,0,TP. HCM,Thành viên,Cửa hàng,0.05,5000
+NV-01029,2024-06-02,Miền Trung,Personal,3,175000.0,76000.0,0,Đà Nẵng,Cá nhân,Website,0.0,14000
+NV-10999,2025-10-07,Miền Bắc,Personal,8,169000.0,102000.0,0,Hải Phòng,Thành viên,Sàn TMĐT,0.1,14000
+NV-23206,2024-10-31,Tây Nguyên,Home,4,232000.0,108000.0,0,Đà Lạt,Cá nhân,Cửa hàng,0.1,5000
+NV-10905,2025-05-11,Miền Nam,Tech,7,427000.0,252000.0,0,Cần Thơ,Doanh nghiệp,Sàn TMĐT,0.0,17000
+NV-45784,2024-04-06,Miền Bắc,Personal,4,161000.0,93000.0,0,Hải Phòng,Cá nhân,Cửa hàng,0.0,5000
+NV-15316,2024-06-08,Miền Trung,Office,2,300000.0,137000.0,0,Đà Nẵng,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-37753,2024-02-12,Miền Nam,Tech,7,441000.0,271000.0,0,TP. HCM,Doanh nghiệp,Sàn TMĐT,0.0,23000
+NV-20224,2024-05-22,Miền Bắc,Personal,2,164000.0,104000.0,2,Hà Nội,Doanh nghiệp,Cửa hàng,0.05,5000
+NV-08750,2024-01-14,Tây Nguyên,Office,2,318000.0,190000.0,0,Đà Lạt,Thành viên,Cửa hàng,0.05,5000
+NV-33941,2025-10-19,Miền Nam,Home,6,234000.0,133000.0,0,Cần Thơ,Cá nhân,Sàn TMĐT,0.15,24000
+NV-37832,2024-12-19,Miền Bắc,Tech,6,460000.0,261000.0,0,Hà Nội,Cá nhân,Cửa hàng,0.0,5000
+NV-33277,2024-08-10,Miền Nam,Office,2,308000.0,181000.0,0,TP. HCM,Doanh nghiệp,Cửa hàng,0.15,5000
+NV-27722,2024-11-25,Miền Nam,Home,2,261000.0,138000.0,0,Cần Thơ,Doanh nghiệp,Website,0.0,19000
+NV-19427,2024-08-22,Miền Nam,Home,5,230000.0,142000.0,5,TP. HCM,Thành viên,Website,0.1,22000
+NV-05127,2024-01-03,Miền Trung,Personal,4,154000.0,84000.0,0,Huế,Doanh nghiệp,Sàn TMĐT,0.15,25000
+NV-22286,2024-12-12,Miền Nam,Home,2,231000.0,117000.0,0,Cần Thơ,Thành viên,Website,0.1,27000
+NV-47793,2025-12-13,Miền Nam,Home,6,236000.0,106000.0,0,TP. HCM,Cá nhân,Website,0.05,17000
+NV-15423,2024-04-25,Miền Nam,Tech,5,433000.0,203000.0,0,TP. HCM,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-02829,2024-08-14,Miền Bắc,Tech,1,427000.0,228000.0,0,Hà Nội,Doanh nghiệp,Website,0.0,17000
+NV-09327,2024-03-18,Miền Bắc,Personal,2,161000.0,84000.0,0,Hà Nội,Thành viên,Cửa hàng,0.0,5000
+NV-17716,2024-02-07,Miền Bắc,Home,4,241000.0,142000.0,0,Hải Phòng,Doanh nghiệp,Website,0.2,23000
+NV-14427,2024-06-16,Tây Nguyên,Home,1,228000.0,104000.0,0,Đà Lạt,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-24685,2024-07-16,Tây Nguyên,Personal,3,155000.0,89000.0,0,Đà Lạt,Cá nhân,Cửa hàng,0.0,5000
+NV-45303,2024-12-14,Miền Bắc,Office,3,300000.0,161000.0,0,Hà Nội,Cá nhân,Website,0.0,23000
+NV-48213,2024-03-29,Miền Nam,Personal,5,155000.0,93000.0,0,Cần Thơ,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-48520,2025-08-25,Tây Nguyên,Home,2,260000.0,106000.0,0,Buôn Ma Thuột,Thành viên,Sàn TMĐT,0.0,17000
+NV-13478,2025-11-25,Miền Bắc,Tech,3,477000.0,231000.0,0,Hải Phòng,Thành viên,Sàn TMĐT,0.05,26000
+NV-04824,2024-01-22,Miền Trung,Personal,2,156000.0,90000.0,0,Đà Nẵng,Cá nhân,Cửa hàng,0.0,5000
+NV-05231,2025-03-31,Miền Trung,Personal,2,160000.0,73000.0,0,Đà Nẵng,Doanh nghiệp,Cửa hàng,0.15,5000
+NV-06928,2024-10-07,Tây Nguyên,Personal,5,166000.0,94000.0,0,Đà Lạt,Doanh nghiệp,Cửa hàng,0.1,5000
+NV-24912,2025-06-12,Miền Bắc,Tech,7,457000.0,290000.0,0,Hải Phòng,Cá nhân,Sàn TMĐT,0.0,14000
+NV-21497,2025-11-04,Miền Nam,Home,2,228000.0,114000.0,0,TP. HCM,Cá nhân,Cửa hàng,0.05,5000
+NV-06874,2024-02-07,Miền Bắc,Personal,6,174000.0,92000.0,0,Hà Nội,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-02650,2025-11-24,Miền Nam,Personal,4,169000.0,88000.0,0,TP. HCM,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-12844,2024-07-12,Miền Bắc,Office,3,318000.0,149000.0,0,Hà Nội,Doanh nghiệp,Cửa hàng,0.15,5000
+NV-18467,2025-11-18,Miền Nam,Office,5,316000.0,154000.0,0,Cần Thơ,Cá nhân,Sàn TMĐT,0.0,19000
+NV-47993,2025-06-12,Miền Nam,Office,4,315000.0,124000.0,0,Cần Thơ,Cá nhân,Website,0.05,17000
+NV-06352,2025-05-10,Tây Nguyên,Tech,5,444000.0,211000.0,0,Buôn Ma Thuột,Cá nhân,Cửa hàng,0.05,5000
+NV-05370,2025-02-18,Miền Nam,Office,3,296000.0,178000.0,0,Cần Thơ,Thành viên,Website,0.05,13000
+NV-13677,2024-10-19,Miền Nam,Tech,4,451000.0,280000.0,0,Cần Thơ,Doanh nghiệp,Cửa hàng,0.1,5000
+NV-05321,2024-01-27,Miền Nam,Personal,2,160000.0,86000.0,0,TP. HCM,Thành viên,Cửa hàng,0.0,5000
+NV-07019,2025-10-24,Miền Bắc,Personal,6,171000.0,94000.0,0,Hà Nội,Cá nhân,Sàn TMĐT,0.05,22000
+NV-00422,2025-05-19,Miền Nam,Home,3,255000.0,162000.0,0,Cần Thơ,Cá nhân,Cửa hàng,0.0,5000
+NV-46197,2024-04-25,Miền Nam,Home,2,242000.0,97000.0,0,Cần Thơ,Cá nhân,Sàn TMĐT,0.0,13000
+NV-48642,2025-01-04,Tây Nguyên,Tech,1,446000.0,176000.0,0,Buôn Ma Thuột,Doanh nghiệp,Cửa hàng,0.15,5000
+NV-00456,2024-08-25,Miền Bắc,Personal,3,159000.0,92000.0,0,Hải Phòng,Doanh nghiệp,Cửa hàng,0.15,5000
+NV-26327,2024-10-06,Miền Trung,Office,1,320000.0,189000.0,0,Đà Nẵng,Thành viên,Cửa hàng,0.0,5000
+NV-25993,2025-11-12,Miền Bắc,Personal,4,160000.0,96000.0,0,Hà Nội,Cá nhân,Website,0.0,16000
+NV-45523,2024-02-16,Miền Trung,Personal,2,159000.0,88000.0,0,Đà Nẵng,Cá nhân,Cửa hàng,0.2,5000
+NV-11331,2025-05-27,Miền Nam,Home,8,257000.0,102000.0,0,Cần Thơ,Doanh nghiệp,Website,0.1,28000
+NV-41679,2024-10-29,Miền Nam,Office,3,308000.0,152000.0,0,Cần Thơ,Cá nhân,Sàn TMĐT,0.0,18000
+NV-48585,2024-09-22,Miền Nam,Personal,8,167000.0,92000.0,0,TP. HCM,Thành viên,Website,0.0,21000
+NV-26325,2024-08-11,Miền Nam,Personal,5,165000.0,99000.0,0,TP. HCM,Cá nhân,Sàn TMĐT,0.0,19000
+NV-27085,2024-07-27,Miền Bắc,Office,7,325000.0,142000.0,0,Hà Nội,Cá nhân,Sàn TMĐT,0.05,13000
+NV-07887,2025-12-07,Miền Trung,Home,5,231000.0,115000.0,0,Huế,Thành viên,Website,0.1,18000
+NV-05023,2024-06-03,Miền Nam,Personal,4,162000.0,70000.0,4,Cần Thơ,Thành viên,Sàn TMĐT,0.0,18000
+NV-07127,2025-05-03,Miền Nam,Office,3,294000.0,175000.0,0,TP. HCM,Thành viên,Cửa hàng,0.0,5000
+NV-32411,2025-07-23,Miền Bắc,Home,5,254000.0,161000.0,0,Hà Nội,Doanh nghiệp,Sàn TMĐT,0.0,24000
+NV-20153,2025-12-31,Miền Bắc,Personal,10,169000.0,84000.0,0,Hải Phòng,Thành viên,Website,0.0,16000
+NV-11705,2025-03-19,Miền Nam,Home,3,256000.0,149000.0,0,TP. HCM,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-06074,2025-02-12,Miền Trung,Personal,5,174000.0,77000.0,0,Huế,Cá nhân,Website,0.0,17000
+NV-22879,2024-01-09,Miền Bắc,Tech,1,429000.0,200000.0,0,Hải Phòng,Doanh nghiệp,Sàn TMĐT,0.0,19000
+NV-21144,2024-11-20,Miền Trung,Personal,5,170000.0,88000.0,0,Đà Nẵng,Cá nhân,Cửa hàng,0.1,5000
+NV-40507,2024-01-20,Miền Trung,Tech,2,448000.0,196000.0,0,Huế,Doanh nghiệp,Cửa hàng,0.15,5000
+NV-00877,2025-09-06,Miền Nam,Home,4,260000.0,130000.0,0,TP. HCM,Cá nhân,Sàn TMĐT,0.0,24000
+NV-06885,2025-04-27,Miền Bắc,Personal,7,161000.0,93000.0,0,Hà Nội,Doanh nghiệp,Sàn TMĐT,0.05,15000
+NV-15933,2024-03-04,Miền Trung,Tech,3,433000.0,268000.0,0,Đà Nẵng,Thành viên,Cửa hàng,0.05,5000
+NV-31707,2025-03-06,Miền Nam,Personal,3,173000.0,96000.0,0,Cần Thơ,Doanh nghiệp,Website,0.0,16000
+NV-26783,2025-04-04,Miền Bắc,Office,3,314000.0,160000.0,0,Hà Nội,Thành viên,Cửa hàng,0.1,5000
+NV-49785,2024-12-08,Miền Bắc,Tech,9,473000.0,266000.0,0,Hải Phòng,Cá nhân,Sàn TMĐT,0.0,14000
+NV-23507,2025-12-28,Miền Nam,Home,4,241000.0,145000.0,0,TP. HCM,Cá nhân,Cửa hàng,0.2,5000
+NV-28972,2025-11-15,Miền Nam,Home,4,245000.0,124000.0,0,TP. HCM,Doanh nghiệp,Sàn TMĐT,0.2,27000
+NV-48721,2025-08-16,Miền Trung,Tech,6,441000.0,212000.0,0,Huế,Doanh nghiệp,Website,0.0,17000
+NV-05377,2024-09-05,Miền Bắc,Tech,2,452000.0,178000.0,0,Hà Nội,Cá nhân,Sàn TMĐT,0.1,14000
+NV-18337,2025-10-24,Miền Bắc,Office,4,318000.0,165000.0,0,Hà Nội,Thành viên,Cửa hàng,0.0,5000
+NV-47875,2024-01-05,Miền Bắc,Office,2,306000.0,157000.0,0,Hải Phòng,Thành viên,Website,0.1,20000
+NV-31545,2025-09-20,Tây Nguyên,Office,5,295000.0,132000.0,0,Đà Lạt,Cá nhân,Website,0.15,24000
+NV-39557,2024-01-12,Miền Trung,Home,4,260000.0,121000.0,0,Huế,Cá nhân,Cửa hàng,0.0,5000
+NV-43210,2025-07-01,Miền Nam,Home,4,255000.0,111000.0,0,Cần Thơ,Doanh nghiệp,Cửa hàng,0.15,5000
+NV-15600,2025-12-30,Miền Nam,Office,5,291000.0,134000.0,0,TP. HCM,Cá nhân,Website,0.15,28000
+NV-47320,2024-08-11,Miền Nam,Home,3,244000.0,132000.0,0,Cần Thơ,Cá nhân,Website,0.15,17000
+NV-19983,2025-08-28,Miền Bắc,Home,5,236000.0,102000.0,0,Hải Phòng,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-31076,2024-07-09,Miền Bắc,Office,3,325000.0,137000.0,0,Hà Nội,Doanh nghiệp,Website,0.0,21000
+NV-20553,2024-06-21,Miền Bắc,Personal,3,164000.0,87000.0,0,Hải Phòng,Cá nhân,Cửa hàng,0.0,5000
+NV-31960,2024-04-12,Miền Nam,Tech,1,453000.0,275000.0,0,TP. HCM,Doanh nghiệp,Cửa hàng,0.1,5000
+NV-40427,2024-05-03,Tây Nguyên,Office,2,292000.0,116000.0,0,Buôn Ma Thuột,Doanh nghiệp,Website,0.0,17000
+NV-29894,2024-01-08,Miền Nam,Personal,4,159000.0,68000.0,0,TP. HCM,Cá nhân,Sàn TMĐT,0.1,23000
+NV-47500,2025-04-01,Miền Nam,Personal,2,169000.0,72000.0,0,TP. HCM,Thành viên,Cửa hàng,0.15,5000
+NV-05889,2025-08-29,Miền Bắc,Personal,4,164000.0,82000.0,0,Hải Phòng,Cá nhân,Cửa hàng,0.0,5000
+NV-22642,2024-03-14,Miền Nam,Office,5,319000.0,140000.0,0,Cần Thơ,Doanh nghiệp,Website,0.0,18000
+NV-11355,2024-03-04,Miền Nam,Personal,4,171000.0,79000.0,0,Cần Thơ,Cá nhân,Cửa hàng,0.15,5000
+NV-16000,2025-07-29,Miền Bắc,Office,2,297000.0,121000.0,0,Hải Phòng,Cá nhân,Cửa hàng,0.0,5000
+NV-43728,2024-10-01,Tây Nguyên,Tech,3,430000.0,263000.0,0,Buôn Ma Thuột,Cá nhân,Cửa hàng,0.15,5000
+NV-01097,2025-10-03,Miền Nam,Personal,6,156000.0,85000.0,0,TP. HCM,Doanh nghiệp,Cửa hàng,0.05,5000
+NV-17563,2024-04-25,Miền Nam,Tech,3,439000.0,194000.0,0,Cần Thơ,Doanh nghiệp,Cửa hàng,0.1,5000
+NV-16096,2024-01-02,Miền Nam,Tech,5,441000.0,236000.0,0,TP. HCM,Thành viên,Cửa hàng,0.0,5000
+NV-30359,2024-08-04,Miền Bắc,Tech,3,460000.0,210000.0,0,Hà Nội,Thành viên,Sàn TMĐT,0.1,12000
+NV-38682,2024-05-19,Tây Nguyên,Personal,4,155000.0,69000.0,0,Buôn Ma Thuột,Cá nhân,Sàn TMĐT,0.1,25000
+NV-21736,2025-12-11,Miền Nam,Tech,9,471000.0,262000.0,0,Cần Thơ,Cá nhân,Cửa hàng,0.0,5000
+NV-21624,2024-09-02,Miền Bắc,Personal,4,159000.0,79000.0,0,Hải Phòng,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-30862,2024-11-10,Miền Nam,Office,4,321000.0,127000.0,0,Cần Thơ,Doanh nghiệp,Website,0.0,13000
+NV-29547,2024-08-11,Miền Nam,Tech,5,425000.0,254000.0,0,TP. HCM,Doanh nghiệp,Website,0.1,27000
+NV-31502,2025-06-11,Miền Trung,Tech,3,435000.0,175000.0,0,Huế,Thành viên,Sàn TMĐT,0.1,22000
+NV-07463,2025-04-13,Miền Nam,Personal,5,158000.0,85000.0,0,Cần Thơ,Doanh nghiệp,Sàn TMĐT,0.0,26000
+NV-27174,2024-05-04,Miền Nam,Home,5,258000.0,161000.0,0,Cần Thơ,Thành viên,Website,0.1,17000
+NV-48568,2025-11-21,Miền Trung,Tech,7,424000.0,201000.0,0,Đà Nẵng,Cá nhân,Website,0.0,23000
+NV-35737,2025-12-30,Miền Bắc,Office,5,308000.0,182000.0,0,Hải Phòng,Cá nhân,Website,0.1,24000
+NV-42275,2025-01-24,Miền Nam,Home,6,259000.0,163000.0,0,Cần Thơ,Cá nhân,Cửa hàng,0.1,5000
+NV-39601,2025-04-17,Miền Nam,Personal,5,168000.0,76000.0,0,TP. HCM,Cá nhân,Sàn TMĐT,0.0,15000
+NV-39129,2024-11-24,Miền Nam,Tech,8,470000.0,268000.0,0,Cần Thơ,Cá nhân,Website,0.0,17000
+NV-41403,2024-07-19,Miền Bắc,Office,3,308000.0,185000.0,0,Hải Phòng,Doanh nghiệp,Sàn TMĐT,0.0,16000
+NV-33485,2025-04-26,Miền Bắc,Home,2,228000.0,93000.0,0,Hải Phòng,Cá nhân,Cửa hàng,0.05,5000
+NV-03770,2025-05-09,Tây Nguyên,Personal,3,154000.0,62000.0,0,Đà Lạt,Thành viên,Sàn TMĐT,0.05,25000
+NV-37906,2024-01-01,Miền Nam,Tech,1,449000.0,273000.0,0,Cần Thơ,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-48597,2024-05-07,Miền Bắc,Tech,5,462000.0,194000.0,5,Hải Phòng,Cá nhân,Sàn TMĐT,0.15,21000
+NV-11887,2024-11-11,Miền Bắc,Tech,3,454000.0,244000.0,0,Hải Phòng,Doanh nghiệp,Website,0.0,17000
+NV-41891,2025-04-08,Miền Nam,Office,3,316000.0,180000.0,3,TP. HCM,Doanh nghiệp,Cửa hàng,0.05,5000
+NV-08468,2024-06-14,Miền Bắc,Personal,7,162000.0,98000.0,0,Hà Nội,Cá nhân,Website,0.0,14000
+NV-30443,2025-11-08,Miền Nam,Home,2,240000.0,149000.0,0,TP. HCM,Cá nhân,Sàn TMĐT,0.0,27000
+NV-04757,2024-12-30,Miền Trung,Home,6,230000.0,143000.0,0,Huế,Cá nhân,Cửa hàng,0.05,5000
+NV-28841,2025-10-20,Tây Nguyên,Personal,4,159000.0,83000.0,0,Buôn Ma Thuột,Doanh nghiệp,Cửa hàng,0.1,5000
+NV-32628,2025-05-02,Miền Trung,Home,8,229000.0,113000.0,0,Huế,Thành viên,Cửa hàng,0.0,5000
+NV-18242,2025-10-06,Miền Trung,Home,4,255000.0,117000.0,0,Đà Nẵng,Cá nhân,Sàn TMĐT,0.1,24000
+NV-31311,2024-04-10,Miền Nam,Personal,4,162000.0,92000.0,0,Cần Thơ,Thành viên,Website,0.1,27000
+NV-37289,2025-04-17,Tây Nguyên,Tech,2,476000.0,240000.0,0,Đà Lạt,Cá nhân,Cửa hàng,0.0,5000
+NV-46935,2025-10-01,Miền Nam,Home,5,245000.0,130000.0,0,Cần Thơ,Doanh nghiệp,Website,0.0,15000
+NV-14152,2024-11-25,Miền Nam,Office,8,296000.0,159000.0,0,Cần Thơ,Doanh nghiệp,Website,0.0,14000
+NV-48204,2024-09-11,Miền Bắc,Home,5,261000.0,165000.0,0,Hà Nội,Doanh nghiệp,Sàn TMĐT,0.15,15000
+NV-18931,2024-09-19,Miền Bắc,Home,3,256000.0,153000.0,3,Hà Nội,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-13155,2025-07-08,Miền Nam,Personal,3,160000.0,80000.0,0,TP. HCM,Thành viên,Website,0.1,23000
+NV-00080,2025-12-19,Miền Bắc,Personal,5,161000.0,68000.0,0,Hải Phòng,Cá nhân,Cửa hàng,0.0,5000
+NV-00290,2024-11-14,Miền Bắc,Home,3,241000.0,138000.0,0,Hà Nội,Cá nhân,Cửa hàng,0.1,5000
+NV-07933,2024-02-16,Miền Trung,Office,5,290000.0,185000.0,0,Đà Nẵng,Doanh nghiệp,Website,0.0,23000
+NV-28912,2025-12-03,Miền Trung,Personal,2,160000.0,73000.0,0,Đà Nẵng,Cá nhân,Website,0.0,22000
+NV-15741,2024-06-10,Miền Bắc,Home,3,259000.0,158000.0,0,Hà Nội,Cá nhân,Website,0.05,25000
+NV-27852,2024-06-13,Miền Nam,Personal,1,158000.0,63000.0,0,Cần Thơ,Thành viên,Sàn TMĐT,0.15,20000
+NV-29250,2025-11-19,Miền Nam,Tech,4,468000.0,239000.0,0,TP. HCM,Cá nhân,Cửa hàng,0.1,5000
+NV-35775,2024-10-16,Miền Trung,Home,3,250000.0,117000.0,0,Đà Nẵng,Doanh nghiệp,Sàn TMĐT,0.1,27000
+NV-41526,2025-02-14,Miền Nam,Home,3,231000.0,113000.0,0,Cần Thơ,Thành viên,Website,0.0,23000
+NV-24881,2025-10-25,Miền Trung,Home,6,241000.0,124000.0,0,Đà Nẵng,Thành viên,Cửa hàng,0.0,5000
+NV-28460,2024-04-06,Miền Nam,Tech,5,431000.0,203000.0,0,Cần Thơ,Cá nhân,Cửa hàng,0.1,5000
+NV-18667,2025-12-12,Miền Bắc,Office,1,307000.0,145000.0,1,Hải Phòng,Thành viên,Sàn TMĐT,0.0,16000
+NV-47408,2024-06-06,Tây Nguyên,Home,3,239000.0,141000.0,0,Đà Lạt,Doanh nghiệp,Sàn TMĐT,0.15,22000
+NV-30140,2025-01-18,Miền Nam,Personal,2,175000.0,77000.0,0,TP. HCM,Thành viên,Cửa hàng,0.0,5000
+NV-36290,2025-09-19,Miền Bắc,Tech,6,456000.0,228000.0,0,Hà Nội,Thành viên,Sàn TMĐT,0.0,15000
+NV-21220,2025-11-18,Miền Nam,Home,6,237000.0,94000.0,0,TP. HCM,Thành viên,Website,0.0,28000
+NV-46786,2024-06-25,Miền Nam,Home,3,254000.0,129000.0,3,TP. HCM,Doanh nghiệp,Sàn TMĐT,0.0,15000
+NV-20895,2024-08-21,Miền Bắc,Personal,4,165000.0,89000.0,0,Hà Nội,Doanh nghiệp,Cửa hàng,0.2,5000
+NV-07036,2024-07-30,Miền Trung,Tech,2,480000.0,280000.0,0,Huế,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-04858,2025-07-08,Miền Trung,Tech,2,429000.0,198000.0,0,Huế,Doanh nghiệp,Website,0.0,19000
+NV-01417,2025-01-25,Miền Bắc,Office,4,296000.0,151000.0,0,Hà Nội,Doanh nghiệp,Cửa hàng,0.0,5000
+NV-45788,2025-08-23,Tây Nguyên,Personal,3,165000.0,96000.0,0,Đà Lạt,Doanh nghiệp,Website,0.05,13000
+NV-43468,2024-12-30,Miền Bắc,Home,6,240000.0,141000.0,0,Hải Phòng,Cá nhân,Website,0.1,16000
+NV-37978,2025-01-16,Miền Nam,Office,1,315000.0,165000.0,1,Cần Thơ,Doanh nghiệp,Website,0.0,14000
+NV-12108,2025-03-28,Tây Nguyên,Home,3,242000.0,132000.0,0,Buôn Ma Thuột,Doanh nghiệp,Sàn TMĐT,0.15,27000
+NV-05998,2024-06-17,Miền Nam,Office,2,320000.0,180000.0,0,Cần Thơ,Doanh nghiệp,Website,0.1,26000
+NV-29432,2025-06-13,Miền Bắc,Home,3,241000.0,98000.0,0,Hà Nội,Cá nhân,Sàn TMĐT,0.0,16000
+NV-26926,2025-05-17,Miền Trung,Personal,3,163000.0,80000.0,0,Đà Nẵng,Doanh nghiệp,Sàn TMĐT,0.05,27000
+NV-00354,2024-06-17,Miền Bắc,Office,2,314000.0,137000.0,0,Hải Phòng,Doanh nghiệp,Sàn TMĐT,0.0,16000
+NV-15319,2025-10-03,Miền Bắc,Office,7,307000.0,178000.0,0,Hà Nội,Doanh nghiệp,Website,0.0,14000
+NV-02455,2024-09-27,Miền Bắc,Tech,2,477000.0,254000.0,0,Hải Phòng,Thành viên,Website,0.0,19000
+NV-34791,2025-10-24,Miền Nam,Office,9,320000.0,195000.0,0,TP. HCM,Thành viên,Cửa hàng,0.0,5000
+NV-12239,2024-11-10,Miền Nam,Home,6,244000.0,100000.0,0,TP. HCM,Cá nhân,Cửa hàng,0.1,5000
+NV-28576,2025-06-19,Tây Nguyên,Tech,4,485000.0,274000.0,0,Đà Lạt,Doanh nghiệp,Website,0.2,26000

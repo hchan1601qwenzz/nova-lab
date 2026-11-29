@@ -1,0 +1,107 @@
+{
+  "timestamp_utc": "2026-11-29T18:22:36.964027+00:00",
+  "target": "https://nova-business-lab.streamlit.app/~/+",
+  "python": "3.12.14",
+  "platform": "Windows",
+  "logical_cores": 12,
+  "system_ram_gib": 15.93,
+  "repeats": 3,
+  "started_with_rss_mib": null,
+  "end_rss_mib": null,
+  "settled_rss_mib": null,
+  "settle_seconds": 0,
+  "levels": [
+    {
+      "case": "dashboard",
+      "concurrent": 1,
+      "samples": 3,
+      "error_pct": 0.0,
+      "response_ms": {
+        "mean": 938.31,
+        "p50": 931.15,
+        "p95": 996.3
+      },
+      "initial_load_ms": {
+        "mean": 938.31,
+        "p50": 931.14,
+        "p95": 996.29
+      },
+      "simulation_ms": {
+        "mean": null,
+        "p50": null,
+        "p95": null
+      },
+      "cpu_peak_one_core_pct": null,
+      "rss_peak_mib": null
+    },
+    {
+      "case": "simulation",
+      "concurrent": 1,
+      "samples": 3,
+      "error_pct": 0.0,
+      "response_ms": {
+        "mean": 394.56,
+        "p50": 414.17,
+        "p95": 424.69
+      },
+      "initial_load_ms": {
+        "mean": 792.6,
+        "p50": 837.32,
+        "p95": 840.6
+      },
+      "simulation_ms": {
+        "mean": 1.27,
+        "p50": 1.0,
+        "p95": 1.81
+      },
+      "cpu_peak_one_core_pct": null,
+      "rss_peak_mib": null
+    },
+    {
+      "case": "dashboard",
+      "concurrent": 5,
+      "samples": 15,
+      "error_pct": 0.0,
+      "response_ms": {
+        "mean": 1430.07,
+        "p50": 1444.15,
+        "p95": 1496.56
+      },
+      "initial_load_ms": {
+        "mean": 1430.06,
+        "p50": 1444.14,
+        "p95": 1496.55
+      },
+      "simulation_ms": {
+        "mean": null,
+        "p50": null,
+        "p95": null
+      },
+      "cpu_peak_one_core_pct": null,
+      "rss_peak_mib": null
+    },
+    {
+      "case": "simulation",
+      "concurrent": 5,
+      "samples": 15,
+      "error_pct": 0.0,
+      "response_ms": {
+        "mean": 917.27,
+        "p50": 911.54,
+        "p95": 952.86
+      },
+      "initial_load_ms": {
+        "mean": 1059.75,
+        "p50": 1066.67,
+        "p95": 1095.12
+      },
+      "simulation_ms": {
+        "mean": 123.12,
+        "p50": 139.3,
+        "p95": 232.22
+      },
+      "cpu_peak_one_core_pct": null,
+      "rss_peak_mib": null
+    }
+  ]
+}

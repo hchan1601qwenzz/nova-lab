@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: nova-lab
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /_stcore/health
+    autoDeployTrigger: checksPass
+    envVars:
+      - key: NOVA_RSS_LIMIT_MB
+        value: "380"
+      - key: NOVA_SIM_WORKERS
+        value: "2"
+      - key: NOVA_MAX_DRAWS
+        value: "100000"

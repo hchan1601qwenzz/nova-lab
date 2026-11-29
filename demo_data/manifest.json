@@ -1,0 +1,259 @@
+{
+  "datasets": {
+    "Raw": {
+      "rows": 50280,
+      "columns": 13,
+      "quality": [
+        {
+          "Dòng dữ liệu": 50280,
+          "Định dạng cần chuẩn hóa": 876,
+          "Mã đơn trùng": 280,
+          "Dòng thiếu / sai kiểu": 413,
+          "Dòng sai quy tắc": 233,
+          "Dòng có vấn đề": 1746
+        },
+        {
+          "Dòng dữ liệu": 50280,
+          "Định dạng cần chuẩn hóa": 0,
+          "Mã đơn trùng": 280,
+          "Dòng thiếu / sai kiểu": 413,
+          "Dòng sai quy tắc": 233,
+          "Dòng có vấn đề": 926
+        },
+        {
+          "Dòng dữ liệu": 50000,
+          "Định dạng cần chuẩn hóa": 0,
+          "Mã đơn trùng": 0,
+          "Dòng thiếu / sai kiểu": 413,
+          "Dòng sai quy tắc": 233,
+          "Dòng có vấn đề": 646
+        },
+        {
+          "Dòng dữ liệu": 49917,
+          "Định dạng cần chuẩn hóa": 0,
+          "Mã đơn trùng": 0,
+          "Dòng thiếu / sai kiểu": 0,
+          "Dòng sai quy tắc": 233,
+          "Dòng có vấn đề": 233
+        },
+        {
+          "Dòng dữ liệu": 49684,
+          "Định dạng cần chuẩn hóa": 0,
+          "Mã đơn trùng": 0,
+          "Dòng thiếu / sai kiểu": 0,
+          "Dòng sai quy tắc": 0,
+          "Dòng có vấn đề": 0
+        }
+      ],
+      "baseline": {
+        "price": 274550,
+        "elasticity": -1.4,
+        "marketing": 0,
+        "market_demand": 15036,
+        "competitor_price": 274550,
+        "unit_cost": 151063,
+        "logistics": 15080,
+        "return_rate": 0.0507,
+        "opex": 0,
+        "capacity": 11892
+      },
+      "months": [
+        "2025-10",
+        "2025-11",
+        "2025-12"
+      ],
+      "capped": [],
+      "revenue_vnd": 51483218150.0,
+      "gross_profit_vnd": 23306855150.0
+    },
+    "Sample": {
+      "rows": 800,
+      "columns": 13,
+      "quality": [
+        {
+          "Dòng dữ liệu": 800,
+          "Định dạng cần chuẩn hóa": 8,
+          "Mã đơn trùng": 8,
+          "Dòng thiếu / sai kiểu": 4,
+          "Dòng sai quy tắc": 5,
+          "Dòng có vấn đề": 24
+        },
+        {
+          "Dòng dữ liệu": 800,
+          "Định dạng cần chuẩn hóa": 0,
+          "Mã đơn trùng": 8,
+          "Dòng thiếu / sai kiểu": 4,
+          "Dòng sai quy tắc": 5,
+          "Dòng có vấn đề": 17
+        },
+        {
+          "Dòng dữ liệu": 792,
+          "Định dạng cần chuẩn hóa": 0,
+          "Mã đơn trùng": 0,
+          "Dòng thiếu / sai kiểu": 4,
+          "Dòng sai quy tắc": 5,
+          "Dòng có vấn đề": 9
+        },
+        {
+          "Dòng dữ liệu": 790,
+          "Định dạng cần chuẩn hóa": 0,
+          "Mã đơn trùng": 0,
+          "Dòng thiếu / sai kiểu": 0,
+          "Dòng sai quy tắc": 5,
+          "Dòng có vấn đề": 5
+        },
+        {
+          "Dòng dữ liệu": 785,
+          "Định dạng cần chuẩn hóa": 0,
+          "Mã đơn trùng": 0,
+          "Dòng thiếu / sai kiểu": 0,
+          "Dòng sai quy tắc": 0,
+          "Dòng có vấn đề": 0
+        }
+      ],
+      "baseline": {
+        "price": 259494,
+        "elasticity": -1.4,
+        "marketing": 0,
+        "market_demand": 269,
+        "competitor_price": 259494,
+        "unit_cost": 141333,
+        "logistics": 14806,
+        "return_rate": 0.0361,
+        "opex": 0,
+        "capacity": 244
+      },
+      "months": [
+        "2025-10",
+        "2025-11",
+        "2025-12"
+      ],
+      "capped": [],
+      "revenue_vnd": 797883700.0,
+      "gross_profit_vnd": 361560700.0
+    }
+  },
+  "issues": [
+    [
+      "Thiếu giá bán",
+      "price",
+      180,
+      2,
+      "NV-00000"
+    ],
+    [
+      "Thiếu giá vốn",
+      "unit_cost",
+      150,
+      3,
+      "NV-00001"
+    ],
+    [
+      "Ngày DD/MM/YYYY",
+      "date",
+      180,
+      4,
+      "NV-00002"
+    ],
+    [
+      "Ngày không tồn tại",
+      "date",
+      38,
+      5,
+      "NV-00003"
+    ],
+    [
+      "Giá có ký hiệu ₫ và dấu phân nhóm",
+      "price",
+      140,
+      6,
+      "NV-00004"
+    ],
+    [
+      "Chi phí có dấu phân nhóm",
+      "logistics_cost",
+      100,
+      7,
+      "NV-00005"
+    ],
+    [
+      "Số lượng dạng chữ",
+      "units",
+      45,
+      8,
+      "NV-00006"
+    ],
+    [
+      "Số lượng âm",
+      "units",
+      55,
+      9,
+      "NV-00007"
+    ],
+    [
+      "Chiết khấu ngoài miền",
+      "discount",
+      56,
+      10,
+      "NV-00008"
+    ],
+    [
+      "Chiết khấu định dạng phần trăm",
+      "discount",
+      100,
+      11,
+      "NV-00009"
+    ],
+    [
+      "Danh mục viết hoa và thừa khoảng trắng",
+      "category",
+      140,
+      12,
+      "NV-00010"
+    ],
+    [
+      "Vùng viết thường",
+      "region",
+      80,
+      13,
+      "NV-00011"
+    ],
+    [
+      "Khoảng trắng ở chi nhánh",
+      "branch",
+      80,
+      14,
+      "NV-00012"
+    ],
+    [
+      "Dòng có giá ngoại lệ",
+      "price",
+      36,
+      15,
+      "NV-00013"
+    ],
+    [
+      "Lượng trả lớn hơn lượng gửi",
+      "returned",
+      48,
+      16,
+      "NV-00014"
+    ],
+    [
+      "Danh mục ngoài schema",
+      "category",
+      38,
+      17,
+      "NV-00015"
+    ],
+    [
+      "Bản ghi trùng",
+      "order_id",
+      280,
+      50002,
+      "NV-29432"
+    ]
+  ],
+  "dictionary_rows": 13,
+  "dictionary_columns": 4
+}
